@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {
+      "id": "ccie-isfodosu",
+      "name": "ISFODOSU · Congreso Caribeño de Investigación Educativa",
+      "url": "https://congresos.isfodosu.edu.do/index.php/ccie",
+      "timezone": "America/Santo_Domingo",
+      "areas": ["educacion", "cientifica", "ia", "inclusiva"]
+    },
+    {
+      "id": "mescyt-cic",
+      "name": "MESCyT · Congreso Internacional de Investigación Científica",
+      "url": "https://mescyt.gob.do/noticias/",
+      "timezone": "America/Santo_Domingo",
+      "areas": ["cientifica", "educacion", "ia", "salud"]
+    }
+  ]
+}
