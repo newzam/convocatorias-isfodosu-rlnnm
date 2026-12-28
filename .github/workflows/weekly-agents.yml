@@ -1,0 +1,146 @@
+name: Agentes Convocatorias (Semanal + Quincenal)
+
+on:
+  schedule:
+    # Lunes 12:00 UTC (08:00 hora de República Dominicana)
+    - cron: '0 12 * * 1'
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'Accion: sync (revision), close (cerrar evento), add (incluir evento)'
+        required: true
+        default: 'sync'
+      event_id:
+        description: 'ID o slug del evento (para close)'
+        required: false
+      event_json:
+        description: 'JSON del evento (para add)'
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  run-agents:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ejecutar agentes (auditoria, vencidos, gestion e informe)
+        env:
+          ACCION: ${{ inputs.accion || 'sync' }}
+          EVENT_ID: ${{ inputs.event_id || '' }}
+          EVENT_JSON: ${{ inputs.event_json || '' }}
+          ADMIN_EMAIL: newman.zambrano@isfodosu.edu.do
+        run: |
+          python3 - <<'EOF'
+          import json, os, datetime, pathlib
+
+          today = datetime.date.today().isoformat()
+          data_dir = pathlib.Path('data')
+          events_path = data_dir / 'events.json'
+          archive_path = data_dir / 'archive.json'
+          sources_path = data_dir / 'sources.json'
+
+          events_doc = json.loads(events_path.read_text(encoding='utf-8')) if events_path.exists() else {"updated_at": today, "events": []}
+          archive_doc = json.loads(archive_path.read_text(encoding='utf-8')) if archive_path.exists() else {"updated_at": today, "archived": []}
+          sources_doc = json.loads(sources_path.read_text(encoding='utf-8')) if sources_path.exists() else {"sources": []}
+
+          events = events_doc.get("events", [])
+          archived = archive_doc.get("archived", [])
+
+          accion = os.environ.get("ACCION", "sync")
+          moved = []
+          added = []
+          closed_manual = []
+
+          # 1. Cierre manual solicitado por el administrador
+          if accion == "close" and os.environ.get("EVENT_ID"):
+              target = os.environ["EVENT_ID"].strip()
+              keep = []
+              for ev in events:
+                  if str(ev.get("id")) == target or str(ev.get("slug")) == target:
+                      ev["state"] = "closed"
+                      ev["closed_reason"] = "Cerrado manualmente por administracion"
+                      archived.append(ev)
+                      closed_manual.append(ev.get("name", target))
+                  else:
+                      keep.append(ev)
+              events = keep
+
+          # 2. Inclusion manual solicitada por el administrador
+          if accion == "add" and os.environ.get("EVENT_JSON"):
+              new_ev = json.loads(os.environ["EVENT_JSON"])
+              new_ev.setdefault("state", "open")
+              events.append(new_ev)
+              added.append(new_ev.get("name", "Evento sin titulo"))
+
+          # 3. Agente Auditor: reubicar vencidos automaticamente
+          still_open = []
+          for ev in events:
+              deadline = ev.get("deadline_date") or ev.get("end_date")
+              if deadline and deadline < today:
+                  ev["state"] = "closed"
+                  archived.append(ev)
+                  moved.append(ev.get("name", "Evento"))
+              else:
+                  still_open.append(ev)
+          events = still_open
+
+          events_doc["updated_at"] = today
+          events_doc["events"] = events
+          archive_doc["updated_at"] = today
+          archive_doc["archived"] = archived
+
+          events_path.write_text(json.dumps(events_doc, ensure_ascii=False, indent=2) + "\n", encoding='utf-8')
+          archive_path.write_text(json.dumps(archive_doc, ensure_ascii=False, indent=2) + "\n", encoding='utf-8')
+
+          # 4. Generar informe (en quincena o en ejecucion manual)
+          week_num = datetime.date.today().isocalendar()[1]
+          is_biweekly = (week_num % 2 == 0) or (accion != "sync")
+          if is_biweekly:
+              reports_dir = pathlib.Path('reports')
+              if not (data_dir / 'reports').exists() and reports_dir.exists():
+                  out_dir = reports_dir
+              else:
+                  out_dir = data_dir / 'reports' if (data_dir / 'reports').exists() else reports_dir
+              out_dir.mkdir(parents=True, exist_ok=True)
+              report_file = out_dir / f"informe-{today}.md"
+              lines = [
+                  f"# Informe quincenal de convocatorias ({today})",
+                  f"- Destinatario de control: {os.environ['ADMIN_EMAIL']}",
+                  f"- Fuentes configuradas: {len(sources_doc.get('sources', []))}",
+                  f"- Abiertas actuales: {len(events)}",
+                  f"- Vencidas / archivadas: {len(archived)}",
+                  f"- Movidas a vencidos en esta corrida: {len(moved)}",
+                  f"- Altas manuales: {len(added)}",
+                  f"- Cierres manuales: {len(closed_manual)}",
+              ]
+              if moved:
+                  lines.append("\n## Movidas a vencidos")
+                  lines.extend(f"- {n}" for n in moved)
+              if added:
+                  lines.append("\n## Incluidas manualmente")
+                  lines.extend(f"- {n}" for n in added)
+              if closed_manual:
+                  lines.append("\n## Cerradas manualmente")
+                  lines.extend(f"- {n}" for n in closed_manual)
+              report_file.write_text("\n".join(lines) + "\n", encoding='utf-8')
+          EOF
+
+      - name: Guardar cambios si hubo ajustes
+        run: |
+          git config user.name "agente-convocatorias"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(agents): actualizacion semanal y auditoria"
+            git push
+          fi
