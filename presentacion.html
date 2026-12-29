@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentación · Convocatorias Académicas · ISFODOSU (RLNNM)</title>
+  <style>
+    :root { --azul:#003876; --azul-oscuro:#001733; --rojo:#c41e1a; --rojo-btn:#b91c1c; --fondo:#f4f6f9; --blanco:#fff; --linea:#dce3ee; --texto:#1e242b; --muted:#475569; --soft-bg:#eef3fa; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.55; }
+    .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
+    .brand-bar { background:var(--blanco); border-bottom:1px solid var(--linea); padding:10px 0; }
+    .brand-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .brand-logo { height:54px; width:auto; display:block; }
+    .brand-links { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:.82rem; }
+    .brand-links a { color:var(--azul); text-decoration:none; font-weight:700; padding:6px 9px; border-radius:8px; }
+    .brand-links a:hover { background:var(--soft-bg); }
+    .a11y-btn { background:#003876; color:#fff; border:none; padding:7px 12px; border-radius:8px; font-weight:700; font-size:.8rem; cursor:pointer; }
+    .dua-panel { background:var(--blanco); border:2px solid var(--azul); border-radius:14px; padding:14px 18px; margin:14px auto; max-width:1120px; }
+    .dua-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; }
+    .dua-grid { display:flex; flex-wrap:wrap; gap:8px; }
+    .dua-grid button { background:var(--soft-bg); color:var(--azul-oscuro); border:1px solid #cbd5e1; border-radius:8px; padding:7px 12px; font-weight:700; font-size:.84rem; cursor:pointer; }
+    header.hero { background:linear-gradient(135deg,#001733 0%,#003876 100%); color:#fff; border-bottom:4px solid var(--rojo); padding:28px 0; }
+    header.hero h1 { margin:4px 0 8px; font-size:1.9rem; color:#fff; }
+    header.hero p { color:#f1f5f9; max-width:860px; }
+    .card { background:var(--blanco); border:1px solid var(--linea); border-radius:14px; padding:24px 26px; margin:22px 0; }
+    .card h2 { margin:0 0 10px; color:var(--azul-oscuro); font-size:1.35rem; }
+    .card h3 { margin:18px 0 8px; color:var(--azul-oscuro); font-size:1.08rem; }
+    .grid-3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; margin:14px 0; }
+    .sub-card { background:var(--soft-bg); border:1px solid var(--linea); border-radius:10px; padding:14px 16px; }
+    .area-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:12px 0; }
+    .area-card { background:var(--soft-bg); border:1px solid var(--linea); border-radius:10px; padding:12px 14px; font-size:.9rem; }
+    .btn-red { display:inline-block; text-decoration:none; background:var(--rojo-btn); color:#fff; font-weight:700; padding:10px 18px; border-radius:9px; margin-right:8px; }
+    .btn-blue { display:inline-block; text-decoration:none; background:#fff; color:#001733; font-weight:700; padding:10px 18px; border-radius:9px; margin-right:8px; }
+    .grado-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:10px; margin-top:12px; }
+    .grado-link { display:block; text-decoration:none; background:var(--soft-bg); color:var(--azul-oscuro); border:1px solid var(--linea); border-radius:10px; padding:10px 13px; font-weight:700; font-size:.88rem; }
+
+    /* Temas y ajustes DUA */
+    body.high-contrast { --fondo:#fff; --blanco:#fff; --soft-bg:#e5e7eb; --linea:#000; --texto:#000; --muted:#000; --azul:#000; --azul-oscuro:#000; }
+    body.high-contrast .ev-title, body.high-contrast .deadline-date, body.high-contrast .deadline-kicker, body.high-contrast .ev-org, body.high-contrast .ev-meta { color:#000 !important; }
+
+    /* Modo oscuro suave corregido con alto contraste legible */
+    body.dark-mode {
+      --fondo:#0f172a; --blanco:#1e293b; --soft-bg:#334155; --linea:#475569;
+      --texto:#f8fafc; --muted:#cbd5e1; --azul:#93c5fd; --azul-oscuro:#e2e8f0;
+    }
+    body.dark-mode .brand-bar,
+    body.dark-mode .quarter-bar,
+    body.dark-mode .cat-bar,
+    body.dark-mode .filters-box,
+    body.dark-mode .ev-card,
+    body.dark-mode .dua-panel,
+    body.dark-mode section.info-section,
+    body.dark-mode .card,
+    body.dark-mode .sub-card,
+    body.dark-mode .area-card {
+      background:#1e293b; color:#f8fafc; border-color:#475569;
+    }
+    body.dark-mode .brand-links a { color:#93c5fd; }
+    body.dark-mode .brand-links a:hover { background:#334155; color:#fff; }
+    body.dark-mode .dua-head { color:#f8fafc; }
+    body.dark-mode .dua-head button, body.dark-mode .dua-grid button {
+      background:#334155; color:#f8fafc; border-color:#64748b;
+    }
+    body.dark-mode .dua-grid button:hover { background:#475569; }
+    body.dark-mode .quarter-bar .label,
+    body.dark-mode .cat-bar .label,
+    body.dark-mode .ev-title,
+    body.dark-mode .deadline-date,
+    body.dark-mode section.info-section h2,
+    body.dark-mode section.info-section h3,
+    body.dark-mode .card h2,
+    body.dark-mode .card h3 { color:#f8fafc !important; }
+    body.dark-mode .ev-org,
+    body.dark-mode .ev-meta,
+    body.dark-mode .deadline-sub,
+    body.dark-mode .kv-k,
+    body.dark-mode p,
+    body.dark-mode li,
+    body.dark-mode td { color:#e2e8f0 !important; }
+    body.dark-mode .deadline-box,
+    body.dark-mode .date-strip,
+    body.dark-mode .grado-link { background:#0f172a; color:#f8fafc; border-color:#475569; }
+    body.dark-mode .deadline-kicker { color:#93c5fd !important; }
+    body.dark-mode .q-pill { background:#0f172a; color:#93c5fd; border-color:#60a5fa; }
+    body.dark-mode .q-pill[aria-pressed="true"] { background:#2563eb; color:#fff; border-color:#93c5fd; }
+    body.dark-mode .q-pill .cnt { background:#334155; color:#f8fafc; }
+    body.dark-mode .c-pill[aria-pressed="false"] { background:#334155; color:#f8fafc; border-color:#64748b; opacity:1; }
+    body.dark-mode .c-pill[aria-pressed="true"] { outline-color:#93c5fd; }
+    body.dark-mode .filters-box input,
+    body.dark-mode .filters-box select,
+    body.dark-mode .btn-clear {
+      background:#0f172a; color:#f8fafc; border-color:#64748b;
+    }
+    body.dark-mode .filters-box input::placeholder { color:#94a3b8; }
+    body.dark-mode .btn-primary { background:#2563eb; color:#fff; }
+    body.dark-mode .btn-outline { background:#0f172a; color:#93c5fd; border-color:#60a5fa; }
+    body.dark-mode details.ev-details summary { color:#93c5fd; }
+    body.dark-mode .chip { background:#334155; color:#f8fafc; }
+    body.dark-mode a { color:#93c5fd; }
+
+    body.sepia { --fondo:#f6efe2; --blanco:#fdf9f2; --soft-bg:#ede2cf; --linea:#d6c7ad; --texto:#3b2f23; --muted:#6b5845; }
+    body.dua-wide { letter-spacing:.03em; word-spacing:.12em; }
+    body.dua-links a { text-decoration:underline !important; }
+    body.dua-reduce-motion * { scroll-behavior:auto !important; transition:none !important; }
+
+  </style>
+</head>
+<body>
+  <div class="brand-bar">
+    <div class="wrap brand-inner">
+      <a href="https://www.isfodosu.edu.do/" target="_blank" rel="noopener"><img class="brand-logo" src="assets/logo-isfodosu-ministerio.png" alt="ISFODOSU"></a>
+      <div class="brand-links">
+        <a href="presentacion.html">Presentación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/presentacion" target="_blank" rel="noopener">Dirección de Investigación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias-internas-pi" target="_blank" rel="noopener">Convocatorias Internas PI</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias" target="_blank" rel="noopener">Convocatorias Internas PID</a>
+        <a href="https://observatoriocientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Observatorio Científico</a>
+        <a href="https://portalcientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Portal Científico</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Wwr9UROUeIbC1OEN-rYFjZO5kFtnqKSmRC3wen8mYOqWyg/viewform" target="_blank" rel="noopener">Registro de productividad científica</a>
+        <button class="a11y-btn" id="a11y-toggle" type="button" onclick="toggleA11yPanel()">Accesibilidad DUA</button>
+      </div>
+    </div>
+  </div>
+  <div id="dua-panel" class="dua-panel" hidden role="dialog" aria-label="Herramientas de accesibilidad DUA">
+    <div class="dua-head">
+      <strong>Accesibilidad DUA (Diseño Universal para el Aprendizaje)</strong>
+      <button type="button" onclick="toggleA11yPanel()" aria-label="Cerrar panel">✕</button>
+    </div>
+    <div class="dua-grid">
+      <button type="button" onclick="setDuaTheme('normal')">Iluminación normal</button>
+      <button type="button" onclick="setDuaTheme('high-contrast')">Alto contraste</button>
+      <button type="button" onclick="setDuaTheme('dark-mode')">Modo oscuro suave</button>
+      <button type="button" onclick="setDuaTheme('sepia')">Lectura cálida (sepia)</button>
+      <button type="button" onclick="stepFont(-1)">Letra A-</button>
+      <button type="button" onclick="stepFont(0)">Letra 100%</button>
+      <button type="button" onclick="stepFont(1)">Letra A+</button>
+      <button type="button" id="dua-spacing-btn" onclick="toggleSpacing()">Espaciado amplio</button>
+      <button type="button" id="dua-underline-btn" onclick="toggleUnderlines()">Subrayar enlaces</button>
+      <button type="button" id="dua-motion-btn" onclick="toggleMotion()">Reducir movimiento</button>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="wrap">
+      <div style="font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;opacity:.92;">Presentación · Convocatorias Académicas</div>
+      <h1>Buscador de congresos, seminarios y simposios · RLNNM</h1>
+      <p>Una herramienta pensada para todos los docentes e investigadores que deseen comunicar sus investigaciones; en este sentido, la División de Investigación del Recinto Luis Napoleón Núñez Molina, buscando consolidar informaciones y con el trabajo colaborativo de la comunidad académica, presenta este sitio web.</p>
+      <div style="margin-top:14px;">
+        <a class="btn-blue" href="index.html#vigentes">Ver todas las convocatorias vigentes</a>
+        <a class="btn-red" href="sugerir.html">Sugerir un evento</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="card">
+      <h2>Presentación · Convocatorias Académicas</h2>
+      <p><strong>Buscador de congresos, seminarios y simposios de la División de Investigación del Recinto Luis Napoleón Núñez Molina, ISFODOSU.</strong></p>
+      <p>Convocatorias Académicas reúne, en un solo lugar, las oportunidades para presentar ponencias, pósteres, talleres y otras contribuciones en eventos científicos y académicos de la República Dominicana y del ámbito internacional, con énfasis en el Caribe e Iberoamérica.</p>
+      <p>Está dirigido a docentes, investigadores y estudiantes de grado del ISFODOSU que desean socializar los resultados de sus investigaciones, dar visibilidad a la producción científica institucional y tejer vínculos con otras universidades, redes y centros de investigación.</p>
+
+      <div class="grid-3">
+        <div class="sub-card"><strong>Qué encontrará</strong><br>Convocatorias con recepción de propuestas abierta, plazos verificados y enlace directo a la fuente oficial.</div>
+        <div class="sub-card"><strong>A quién se dirige</strong><br>Personal docente e investigador y estudiantes de los programas de grado del Recinto.</div>
+        <div class="sub-card"><strong>Cómo se mantiene</strong><br>Las fuentes oficiales se revisan periódicamente para detectar convocatorias nuevas, prórrogas, cambios de plazo y cancelaciones.</div>
+      </div>
+
+      <h3>Cómo funciona el buscador</h3>
+      <p>Busque por palabra clave y filtre por área temática, programa de grado, tipo de evento, modalidad y trimestre de cierre. Cada ficha indica la entidad organizadora, la sede o modalidad, los tipos de contribución admitidos y el enlace a la convocatoria oficial. La fecha límite para presentar propuestas aparece separada de la fecha de celebración del evento.</p>
+
+      <h3>Áreas temáticas</h3>
+      <div class="area-grid">
+        <div class="area-card"><strong>Educación</strong><br>Formación docente, didáctica, currículo, evaluación, investigación y gestión educativa, lenguas, artes y alfabetización informacional.</div>
+        <div class="area-card"><strong>Educación inclusiva</strong><br>Accesibilidad, educación especial, diseño universal para el aprendizaje, apoyos educativos y participación escolar.</div>
+        <div class="area-card"><strong>Educación científica</strong><br>Enseñanza de la matemática, la física, la biología y la química; alfabetización científica, educación ambiental y enfoques STEM/STEAM.</div>
+        <div class="area-card"><strong>Inteligencia Artificial</strong><br>Aplicaciones de la IA a la enseñanza, el aprendizaje, la evaluación y la investigación, y su uso responsable.</div>
+        <div class="area-card"><strong>Filosofía</strong><br>Filosofía de la educación, ética, epistemología, lógica y filosofía de la ciencia.</div>
+        <div class="area-card"><strong>Salud</strong><br>Salud escolar y pública, salud mental, prevención y actividad física orientada a la promoción de la salud.</div>
+        <div class="area-card"><strong>Bienestar</strong><br>Desarrollo socioemocional, convivencia, sentido de pertenencia, bienestar docente y estudiantil y calidad de vida.</div>
+      </div>
+
+      <h3>Programas de grado que oferta el RLNNM</h3>
+      <p>Consulta la oferta académica de grado en <a href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Programas de Grado · ISFODOSU</a>.</p>
+      <div class="grado-grid">
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Inicial (EI)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Primaria Primer Ciclo (P1)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Primaria Segundo Ciclo (P2)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Lengua Española y Literatura (LEL)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Ciencias Sociales (CS)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Matemática y Física (MF)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Biología y Química (BQ)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Física (EF)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Inglés (ING)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Especial e Inclusiva (EEI)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Educación Artística (ART)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Orientación Escolar (OE)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Psicología Educativa (PSE)</a>
+        <a class="grado-link" href="https://www.isfodosu.edu.do/index.php/programas/grado" target="_blank" rel="noopener">Bibliotecología (BIB)</a>
+      </div>
+
+      <h3>Criterios de publicación</h3>
+      <ul>
+        <li>Recepción de propuestas abierta, con un plazo de envío explícito y verificable.</li>
+        <li>Fuente oficial de la entidad organizadora, que es la referencia para requisitos, plazos y modalidades.</li>
+        <li>Fechas de celebración publicadas por el organizador.</li>
+        <li>Correspondencia con al menos un área temática prioritaria.</li>
+      </ul>
+    </div>
+  </main>
+  <script>
+    let DUA_SCALE = 100;
+    function toggleA11yPanel() {
+      const p = document.getElementById("dua-panel");
+      if (p) p.hidden = !p.hidden;
+    }
+    function setDuaTheme(mode) {
+      document.body.classList.remove("high-contrast", "dark-mode", "sepia");
+      if (mode !== "normal") document.body.classList.add(mode);
+    }
+    function stepFont(dir) {
+      if (dir === 0) DUA_SCALE = 100;
+      else DUA_SCALE = Math.max(85, Math.min(140, DUA_SCALE + dir * 10));
+      document.documentElement.style.fontSize = DUA_SCALE + "%";
+    }
+    function toggleSpacing() {
+      document.body.classList.toggle("dua-wide");
+    }
+    function toggleUnderlines() {
+      document.body.classList.toggle("dua-links");
+    }
+    function toggleMotion() {
+      document.body.classList.toggle("dua-reduce-motion");
+    }
+  </script>
+</body>
+</html>

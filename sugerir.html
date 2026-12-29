@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sugerir un evento · Convocatorias Académicas · ISFODOSU (RLNNM)</title>
+  <style>
+    :root {
+      --azul: #003876; --azul-oscuro: #001733; --rojo: #c41e1a;
+      --fondo: #f4f6f9; --blanco: #ffffff; --linea: #dce3ee;
+      --texto: #1e242b; --muted: #5a6472; --soft-bg: #eef3fa;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.5; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 20px; }
+    .brand-bar { background:var(--blanco); border-bottom:1px solid var(--linea); padding:10px 0; }
+    .brand-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .brand-logo { height:52px; width:auto; display:block; }
+    .brand-links { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:.82rem; }
+    .brand-links a { color:var(--azul); text-decoration:none; font-weight:700; padding:6px 9px; border-radius:8px; }
+    .brand-links a:hover { background:var(--soft-bg); }
+    header.hero { background:linear-gradient(135deg,var(--azul-oscuro) 0%,var(--azul) 100%); color:#fff; border-bottom:4px solid var(--rojo); padding:24px 0; }
+    header.hero h1 { margin:4px 0 6px; font-size:1.7rem; }
+    header.hero p { margin:0; opacity:.94; }
+    .kicker { font-size:.78rem; text-transform:uppercase; letter-spacing:.07em; font-weight:700; opacity:.9; }
+    nav.subnav { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 14px; }
+    nav.subnav a { text-decoration:none; background:var(--blanco); color:var(--azul); border:1px solid var(--linea); padding:8px 14px; border-radius:999px; font-weight:700; font-size:.9rem; }
+    nav.subnav a.active { background:var(--azul-oscuro); color:#fff; border-color:var(--azul-oscuro); }
+    .card { background:var(--blanco); border:1px solid var(--linea); border-radius:14px; padding:24px 26px; margin-bottom:24px; box-shadow:0 2px 6px rgba(0,23,51,.04); }
+    .notice { background:var(--soft-bg); border-left:4px solid var(--azul); border-radius:10px; padding:12px 16px; font-size:.9rem; color:#1e3a5f; margin-bottom:18px; }
+    form { display:grid; gap:14px; }
+    .row-2 { display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
+    label.field { display:grid; gap:6px; font-weight:700; font-size:.9rem; color:var(--azul-oscuro); }
+    .req { color:var(--rojo); }
+    input, select { padding:11px 13px; border:1px solid #cbd5e1; border-radius:9px; font:inherit; font-weight:400; color:var(--texto); background:#fff; }
+    .btn-primary { background:var(--rojo); color:#fff; border:none; padding:12px 24px; border-radius:9px; font-weight:700; font-size:.96rem; cursor:pointer; justify-self:start; margin-top:4px; }
+    .sent-msg { background:#ecfdf5; border:1px solid #6ee7b7; color:#065f46; border-radius:10px; padding:12px 16px; margin-top:14px; font-size:.9rem; }
+    footer { background:var(--azul-oscuro); color:#cbd5e1; padding:20px 0; text-align:center; font-size:.86rem; margin-top:36px; }
+    @media (max-width: 720px) { .row-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="brand-bar">
+    <div class="wrap brand-inner">
+      <a href="https://www.isfodosu.edu.do/" target="_blank" rel="noopener">
+        <img class="brand-logo" src="assets/logo-isfodosu-ministerio.png" alt="ISFODOSU / Ministerio de Educación">
+      </a>
+      <div class="brand-links">
+        <a href="presentacion.html">Presentación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/presentacion" target="_blank" rel="noopener">Dirección de Investigación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias-internas-pi" target="_blank" rel="noopener">Convocatorias Internas PI</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias" target="_blank" rel="noopener">Convocatorias Internas PID</a>
+        <a href="https://observatoriocientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Observatorio Científico</a>
+        <a href="https://portalcientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Portal Científico</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Wwr9UROUeIbC1OEN-rYFjZO5kFtnqKSmRC3wen8mYOqWyg/viewform" target="_blank" rel="noopener">Registro de productividad científica</a>
+
+      </div>
+    </div>
+  </div>
+  <header class="hero">
+    <div class="wrap">
+      <div class="kicker">División de Investigación · Recinto Luis Napoleón Núñez Molina</div>
+      <h1>Sugerir un evento o convocatoria</h1>
+      <p>Tu propuesta se envía al correo institucional del coordinador de investigación para revisión y posterior publicación.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav class="subnav">
+      <a href="index.html#abiertas">Abiertas 2027</a>
+      
+      <a class="active" href="sugerir.html">Sugerir un evento</a>
+    </nav>
+
+    <div class="card">
+      <div class="notice">
+        Completa tus datos institucionales y la información básica del evento. Al pulsar <strong>Enviar</strong>, se abrirá tu correo dirigido a <strong>newman.zambrano@isfodosu.edu.do</strong> para que el coordinador valide y tramite la publicación.
+      </div>
+      <form id="sug-form">
+        <div class="row-2">
+          <label class="field">Nombre y apellido de quien propone <span class="req">*</span>
+            <input id="p-name" required placeholder="Ej.: Ana Pérez Gómez">
+          </label>
+          <label class="field">Correo institucional <span class="req">*</span>
+            <input id="p-email" type="email" required placeholder="nombre.apellido@isfodosu.edu.do">
+          </label>
+        </div>
+        <label class="field">Nombre oficial del evento o convocatoria <span class="req">*</span>
+          <input id="s-name" required placeholder="Título completo sin abreviaturas ambiguas">
+        </label>
+        <label class="field">URL oficial de la convocatoria <span class="req">*</span>
+          <input id="s-url" type="url" required placeholder="https://... (enlace directo verificable)">
+        </label>
+        <div class="row-2">
+          <label class="field">Entidad organizadora <span class="req">*</span>
+            <input id="s-org" required placeholder="Institución o red convocante">
+          </label>
+          <label class="field">Categoría <span class="req">*</span>
+            <select id="s-type" required>
+              <option value="Congreso">Congreso</option>
+              <option value="Conferencia">Conferencia</option>
+              <option value="Simposio">Simposio</option>
+              <option value="Seminario">Seminario</option>
+              <option value="Convocatoria de investigación">Convocatoria de investigación</option>
+              <option value="Beca / intercambio">Beca / intercambio</option>
+            </select>
+          </label>
+        </div>
+        <label class="field">Modalidad <span class="req">*</span>
+          <select id="s-mod" required>
+            <option value="Presencial">Presencial</option>
+            <option value="Híbrida">Híbrida</option>
+            <option value="Virtual">Virtual</option>
+          </select>
+        </label>
+        <button class="btn-primary" type="submit">Enviar</button>
+      </form>
+      <div id="sent-box" class="sent-msg" hidden>
+        Se ha preparado el correo dirigido a <strong>newman.zambrano@isfodosu.edu.do</strong>. Si tu cliente de correo no se abrió automáticamente, copia y envía los datos por esa vía.
+      </div>
+    </div>
+  </main>
+  <footer>
+    <div class="wrap">División de Investigación · Recinto Luis Napoleón Núñez Molina · ISFODOSU</div>
+  </footer>
+  <script>
+    document.getElementById('sug-form').addEventListener('submit', e => {
+      e.preventDefault();
+      const proposer = document.getElementById('p-name').value.trim();
+      const email = document.getElementById('p-email').value.trim();
+      const name = document.getElementById('s-name').value.trim();
+      const url = document.getElementById('s-url').value.trim();
+      const org = document.getElementById('s-org').value.trim();
+      const type = document.getElementById('s-type').value;
+      const mod = document.getElementById('s-mod').value;
+      const subject = encodeURIComponent('[Propuesta de evento] ' + name);
+      const body = encodeURIComponent(
+        `Propuesto por: ${proposer}\n` +
+        `Correo institucional: ${email}\n` +
+        `Nombre oficial del evento o convocatoria: ${name}\n` +
+        `URL oficial de la convocatoria: ${url}\n` +
+        `Entidad organizadora: ${org}\n` +
+        `Categoría: ${type}\n` +
+        `Modalidad: ${mod}\n`
+      );
+      document.getElementById('sent-box').hidden = false;
+      window.location.href = `mailto:newman.zambrano@isfodosu.edu.do?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,507 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convocatorias Académicas · División de Investigación · ISFODOSU (RLNNM)</title>
+  <style>
+    :root {
+      --azul: #003876; --azul-oscuro: #001733; --rojo: #c41e1a; --rojo-btn: #b91c1c;
+      --crema: #fef3c7; --crema-tx: #92400e; --fondo: #f4f6f9; --blanco: #ffffff;
+      --linea: #dce3ee; --texto: #1e242b; --muted: #5a6472; --soft-bg: #eef3fa;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; font-size: 100%; }
+    body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.5; }
+    .wrap { max-width:1180px; margin:0 auto; padding:0 20px; }
+
+    .brand-bar { background:var(--blanco); border-bottom:1px solid var(--linea); padding:10px 0; }
+    .brand-inner { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .brand-logo { height:56px; width:auto; display:block; }
+    .brand-links { display:flex; flex-wrap:wrap; gap:6px; align-items:center; font-size:.82rem; }
+    .brand-links a { color:var(--azul); text-decoration:none; font-weight:700; padding:6px 9px; border-radius:8px; }
+    .brand-links a:hover { background:var(--soft-bg); }
+    .a11y-btn { background:#003876; color:#fff; border:none; padding:7px 12px; border-radius:8px; font-weight:700; font-size:.8rem; cursor:pointer; }
+
+    .dua-panel {
+      background:var(--blanco); border:2px solid var(--azul); border-radius:14px;
+      padding:14px 18px; margin:14px auto; max-width:1140px; box-shadow:0 8px 24px rgba(0,23,51,.12);
+    }
+    .dua-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; color:var(--azul-oscuro); }
+    .dua-head button { background:none; border:1px solid #cbd5e1; border-radius:8px; padding:4px 9px; cursor:pointer; font-weight:700; }
+    .dua-grid { display:flex; flex-wrap:wrap; gap:8px; }
+    .dua-grid button { background:var(--soft-bg); color:var(--azul-oscuro); border:1px solid #cbd5e1; border-radius:8px; padding:7px 12px; font-weight:700; font-size:.84rem; cursor:pointer; }
+
+    header.hero { background:linear-gradient(135deg,#001733 0%,#003876 100%); color:#fff; border-bottom:4px solid var(--rojo); padding:26px 0 22px; }
+    .hero-kicker { font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; opacity:.92; font-weight:700; margin-bottom:6px; }
+    header.hero h1 { margin:0 0 8px; font-size:1.95rem; line-height:1.15; color:#fff; }
+    header.hero p { margin:0 0 16px; max-width:860px; font-size:.98rem; opacity:.96; color:#f1f5f9; }
+    .hero-nav { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+    .hero-nav a { text-decoration:none; background:rgba(255,255,255,.14); color:#fff; border:1px solid rgba(255,255,255,.32); padding:8px 14px; border-radius:999px; font-weight:700; font-size:.88rem; }
+    .hero-nav a.primary { background:#ffffff; color:#001733; border-color:#ffffff; }
+    .hero-nav a.suggest-red { background:var(--rojo-btn); color:#fff; border-color:#fca5a5; }
+
+    .quarter-bar, .cat-bar {
+      background:var(--blanco); border:1px solid var(--linea); border-radius:14px;
+      padding:13px 18px; margin:16px 0 12px; display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+    }
+    .quarter-bar .label, .cat-bar .label { font-weight:800; color:var(--azul-oscuro); margin-right:4px; font-size:.9rem; }
+    .q-pill { display:inline-flex; align-items:center; gap:7px; border:2px solid var(--azul); background:var(--blanco); color:var(--azul); border-radius:999px; padding:6px 13px; font-weight:700; font-size:.86rem; cursor:pointer; }
+    .q-pill .cnt { background:#e2e8f0; color:#001733; border-radius:999px; padding:1px 8px; font-size:.78rem; }
+    .q-pill[aria-pressed="true"] { background:#001733; color:#fff; border-color:#001733; }
+    .q-pill[aria-pressed="true"] .cnt { background:rgba(255,255,255,.22); color:#fff; }
+
+    .c-pill { display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:6px 13px; font-weight:700; font-size:.84rem; cursor:pointer; border:1.5px solid transparent; }
+    .c-pill[aria-pressed="false"] { opacity:.88; background:#f1f5f9; color:#1e293b; border-color:#cbd5e1; }
+    .c-pill[aria-pressed="true"] { outline:2.5px solid var(--azul-oscuro); outline-offset:1px; }
+    .cat-badge { display:inline-block; padding:2px 10px; border-radius:999px; font-size:.76rem; font-weight:800; margin-right:6px; }
+    .cat-Congreso, .c-Congreso { background:#1d4ed8; color:#fff; }
+    .cat-Conferencia, .c-Conferencia { background:#0f766e; color:#fff; }
+    .cat-Simposio, .c-Simposio { background:#7c3aed; color:#fff; }
+    .cat-Seminario, .c-Seminario { background:#b45309; color:#fff; }
+    .cat-Investigacion, .c-Investigacion { background:#be123c; color:#fff; }
+    .cat-Beca, .c-Beca { background:#15803d; color:#fff; }
+
+    .filters-box {
+      background:var(--blanco); border:1px solid var(--linea); border-radius:14px; padding:15px 18px;
+      margin-bottom:20px; display:grid; grid-template-columns:1.8fr 1fr 1fr 1fr auto; gap:10px; align-items:center;
+    }
+    .filters-box input, .filters-box select { padding:9px 12px; border:1px solid #cbd5e1; border-radius:9px; font:inherit; font-size:.9rem; background:#fff; color:#1e242b; }
+    .btn-clear { background:transparent; color:var(--azul); border:1px solid #cbd5e1; padding:9px 12px; border-radius:9px; font-weight:700; cursor:pointer; }
+
+    .cards-stack { display:grid; gap:18px; margin-bottom:26px; }
+    .ev-card { background:var(--blanco); border:1px solid var(--linea); border-left:5px solid var(--azul); border-radius:14px; padding:18px 20px; box-shadow:0 2px 6px rgba(0,23,51,.04); }
+    .ev-card.featured { border-left-color:var(--rojo); }
+    .ev-grid { display:grid; grid-template-columns:235px 1fr; gap:20px; align-items:start; }
+    .deadline-box { background:var(--soft-bg); border-radius:12px; padding:14px 16px; }
+    .deadline-kicker { font-size:.74rem; font-weight:800; color:var(--azul); text-transform:uppercase; letter-spacing:.04em; margin-bottom:6px; }
+    .deadline-date { font-size:1.25rem; font-weight:800; color:var(--azul-oscuro); line-height:1.2; margin-bottom:4px; }
+    .deadline-sub { font-size:.8rem; color:var(--muted); margin-bottom:10px; }
+    .countdown-pill { display:inline-block; background:var(--rojo-btn); color:#fff; font-weight:800; font-size:.8rem; padding:4px 11px; border-radius:999px; }
+    .countdown-pill.amber { background:var(--crema); color:var(--crema-tx); }
+    .ev-meta { font-size:.86rem; color:var(--muted); margin-bottom:4px; }
+    .ev-title { margin:0 0 4px; font-size:1.26rem; color:var(--azul-oscuro); }
+    .ev-org { font-size:.94rem; color:#334155; margin-bottom:10px; }
+    .chips { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px; }
+    .chip { font-size:.78rem; font-weight:700; padding:3px 10px; border-radius:999px; background:#eef2f6; color:#334155; }
+    .chip.a-educacion { background:#dbeafe; color:#1e40af; }
+    .chip.a-ia { background:#ede9fe; color:#5b21b6; }
+    .chip.a-inclusiva { background:#ccfbf1; color:#115e59; }
+    .chip.a-cientifica { background:#ecfccb; color:#3f6212; }
+    .chip.a-filosofia { background:#fef3c7; color:#92400e; }
+    .chip.a-salud { background:#fee2e2; color:#991b1b; }
+    .chip.a-bienestar { background:#fce7f3; color:#9d174d; }
+    .ev-actions { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    .btn-primary { text-decoration:none; background:#001733; color:#fff; font-weight:700; font-size:.88rem; padding:9px 16px; border-radius:9px; }
+    .btn-outline { text-decoration:none; background:#fff; color:#001733; border:1.5px solid #001733; font-weight:700; font-size:.88rem; padding:8px 14px; border-radius:9px; }
+
+    details.ev-details { margin-top:14px; border-top:1px solid var(--linea); padding-top:10px; }
+    details.ev-details summary { cursor:pointer; color:var(--azul); font-weight:800; font-size:.92rem; }
+    .detail-body { padding-top:12px; font-size:.9rem; }
+    .kv-grid { display:grid; grid-template-columns:200px 1fr; gap:6px 14px; margin-bottom:14px; }
+    .kv-k { font-weight:700; color:var(--muted); }
+    .date-strip { background:var(--fondo); border-radius:9px; padding:10px 14px; margin-bottom:8px; display:grid; grid-template-columns:210px 1fr; gap:10px; }
+
+    section.info-section { background:var(--blanco); border:1px solid var(--linea); border-radius:14px; padding:24px 26px; margin:22px 0; }
+    section.info-section h2 { margin:0 0 12px; color:var(--azul-oscuro); font-size:1.35rem; border-bottom:2px solid var(--soft-bg); padding-bottom:8px; }
+    .grado-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:10px; margin-top:12px; }
+    .grado-link { display:block; text-decoration:none; background:var(--soft-bg); color:var(--azul-oscuro); border:1px solid var(--linea); border-radius:10px; padding:10px 13px; font-weight:700; font-size:.88rem; }
+    .grado-link:hover { border-color:var(--azul); background:#e2ecf9; }
+
+    footer.inst-footer { background:#001733; color:#e2e8f0; padding:28px 0; margin-top:36px; font-size:.9rem; }
+    .footer-grid { display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:24px; }
+    .footer-logo-wrap { background:#fff; padding:8px; border-radius:10px; display:inline-block; }
+    .footer-logo-wrap img { height:42px; width:auto; display:block; }
+    footer.inst-footer h4 { margin:0 0 10px; color:#fff; font-size:.96rem; }
+    footer.inst-footer a { color:#e2e8f0; text-decoration:underline; display:block; margin-bottom:5px; font-size:.86rem; }
+
+    /* Temas y ajustes DUA */
+    body.high-contrast { --fondo:#fff; --blanco:#fff; --soft-bg:#e5e7eb; --linea:#000; --texto:#000; --muted:#000; --azul:#000; --azul-oscuro:#000; }
+    body.high-contrast .ev-title, body.high-contrast .deadline-date, body.high-contrast .deadline-kicker, body.high-contrast .ev-org, body.high-contrast .ev-meta { color:#000 !important; }
+
+    /* Modo oscuro suave corregido con alto contraste legible */
+    body.dark-mode {
+      --fondo:#0f172a; --blanco:#1e293b; --soft-bg:#334155; --linea:#475569;
+      --texto:#f8fafc; --muted:#cbd5e1; --azul:#93c5fd; --azul-oscuro:#e2e8f0;
+    }
+    body.dark-mode .brand-bar,
+    body.dark-mode .quarter-bar,
+    body.dark-mode .cat-bar,
+    body.dark-mode .filters-box,
+    body.dark-mode .ev-card,
+    body.dark-mode .dua-panel,
+    body.dark-mode section.info-section,
+    body.dark-mode .card,
+    body.dark-mode .sub-card,
+    body.dark-mode .area-card {
+      background:#1e293b; color:#f8fafc; border-color:#475569;
+    }
+    body.dark-mode .brand-links a { color:#93c5fd; }
+    body.dark-mode .brand-links a:hover { background:#334155; color:#fff; }
+    body.dark-mode .dua-head { color:#f8fafc; }
+    body.dark-mode .dua-head button, body.dark-mode .dua-grid button {
+      background:#334155; color:#f8fafc; border-color:#64748b;
+    }
+    body.dark-mode .dua-grid button:hover { background:#475569; }
+    body.dark-mode .quarter-bar .label,
+    body.dark-mode .cat-bar .label,
+    body.dark-mode .ev-title,
+    body.dark-mode .deadline-date,
+    body.dark-mode section.info-section h2,
+    body.dark-mode section.info-section h3,
+    body.dark-mode .card h2,
+    body.dark-mode .card h3 { color:#f8fafc !important; }
+    body.dark-mode .ev-org,
+    body.dark-mode .ev-meta,
+    body.dark-mode .deadline-sub,
+    body.dark-mode .kv-k,
+    body.dark-mode p,
+    body.dark-mode li,
+    body.dark-mode td { color:#e2e8f0 !important; }
+    body.dark-mode .deadline-box,
+    body.dark-mode .date-strip,
+    body.dark-mode .grado-link { background:#0f172a; color:#f8fafc; border-color:#475569; }
+    body.dark-mode .deadline-kicker { color:#93c5fd !important; }
+    body.dark-mode .q-pill { background:#0f172a; color:#93c5fd; border-color:#60a5fa; }
+    body.dark-mode .q-pill[aria-pressed="true"] { background:#2563eb; color:#fff; border-color:#93c5fd; }
+    body.dark-mode .q-pill .cnt { background:#334155; color:#f8fafc; }
+    body.dark-mode .c-pill[aria-pressed="false"] { background:#334155; color:#f8fafc; border-color:#64748b; opacity:1; }
+    body.dark-mode .c-pill[aria-pressed="true"] { outline-color:#93c5fd; }
+    body.dark-mode .filters-box input,
+    body.dark-mode .filters-box select,
+    body.dark-mode .btn-clear {
+      background:#0f172a; color:#f8fafc; border-color:#64748b;
+    }
+    body.dark-mode .filters-box input::placeholder { color:#94a3b8; }
+    body.dark-mode .btn-primary { background:#2563eb; color:#fff; }
+    body.dark-mode .btn-outline { background:#0f172a; color:#93c5fd; border-color:#60a5fa; }
+    body.dark-mode details.ev-details summary { color:#93c5fd; }
+    body.dark-mode .chip { background:#334155; color:#f8fafc; }
+    body.dark-mode a { color:#93c5fd; }
+
+    body.sepia { --fondo:#f6efe2; --blanco:#fdf9f2; --soft-bg:#ede2cf; --linea:#d6c7ad; --texto:#3b2f23; --muted:#6b5845; }
+    body.dua-wide { letter-spacing:.03em; word-spacing:.12em; }
+    body.dua-links a { text-decoration:underline !important; }
+    body.dua-reduce-motion * { scroll-behavior:auto !important; transition:none !important; }
+
+    @media (max-width:900px) {
+      .ev-grid, .filters-box, .footer-grid, .kv-grid, .date-strip { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="brand-bar">
+    <div class="wrap brand-inner">
+      <a href="https://www.isfodosu.edu.do/" target="_blank" rel="noopener">
+        <img class="brand-logo" src="assets/logo-isfodosu-ministerio.png" alt="ISFODOSU / Ministerio de Educación">
+      </a>
+      <div class="brand-links">
+        <a href="presentacion.html">Presentación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/presentacion" target="_blank" rel="noopener">Dirección de Investigación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias-internas-pi" target="_blank" rel="noopener">Convocatorias Internas PI</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias" target="_blank" rel="noopener">Convocatorias Internas PID</a>
+        <a href="https://observatoriocientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Observatorio Científico</a>
+        <a href="https://portalcientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Portal Científico</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Wwr9UROUeIbC1OEN-rYFjZO5kFtnqKSmRC3wen8mYOqWyg/viewform" target="_blank" rel="noopener">Registro de productividad científica</a>
+        <button class="a11y-btn" id="a11y-toggle" type="button" onclick="toggleA11yPanel()">Accesibilidad DUA</button>
+      </div>
+    </div>
+  </div>
+  <div id="dua-panel" class="dua-panel" hidden role="dialog" aria-label="Herramientas de accesibilidad DUA">
+    <div class="dua-head">
+      <strong>Accesibilidad DUA (Diseño Universal para el Aprendizaje)</strong>
+      <button type="button" onclick="toggleA11yPanel()" aria-label="Cerrar panel">✕</button>
+    </div>
+    <div class="dua-grid">
+      <button type="button" onclick="setDuaTheme('normal')">Iluminación normal</button>
+      <button type="button" onclick="setDuaTheme('high-contrast')">Alto contraste</button>
+      <button type="button" onclick="setDuaTheme('dark-mode')">Modo oscuro suave</button>
+      <button type="button" onclick="setDuaTheme('sepia')">Lectura cálida (sepia)</button>
+      <button type="button" onclick="stepFont(-1)">Letra A-</button>
+      <button type="button" onclick="stepFont(0)">Letra 100%</button>
+      <button type="button" onclick="stepFont(1)">Letra A+</button>
+      <button type="button" id="dua-spacing-btn" onclick="toggleSpacing()">Espaciado amplio</button>
+      <button type="button" id="dua-underline-btn" onclick="toggleUnderlines()">Subrayar enlaces</button>
+      <button type="button" id="dua-motion-btn" onclick="toggleMotion()">Reducir movimiento</button>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="wrap">
+      <div class="hero-kicker">División de Investigación · Recinto Luis Napoleón Núñez Molina · ISFODOSU</div>
+      <h1>Convocatorias Académicas</h1>
+      <p>Una herramienta pensada para todos los docentes e investigadores que deseen comunicar sus investigaciones; en este sentido, la División de Investigación del Recinto Luis Napoleón Núñez Molina, buscando consolidar informaciones y con el trabajo colaborativo de la comunidad académica, presenta este sitio web con todas las convocatorias vigentes (congresos, conferencias, simposios, seminarios, convocatorias de investigación y becas / intercambios).</p>
+      <nav class="hero-nav" aria-label="Navegación principal">
+        <a class="primary" href="#vigentes">Todas las vigentes (<span id="nav-open-cnt">0</span>)</a>
+        <a href="presentacion.html">Presentación</a>
+        <a class="suggest-red" href="sugerir.html">Sugerir un evento</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="vigentes" class="quarter-bar" role="region" aria-label="Filtrar por trimestre de cierre">
+      <span class="label">Cierran en:</span>
+      <button class="q-pill" data-q="ALL" aria-pressed="true" onclick="setQuarter('ALL')">Ver todas <span class="cnt" id="cnt-ALL">0</span></button>
+      <button class="q-pill" data-q="2027-Q1" aria-pressed="false" onclick="setQuarter('2027-Q1')">Enero–Marzo 2027 <span class="cnt" id="cnt-2027-Q1">0</span></button>
+      <button class="q-pill" data-q="2027-Q2" aria-pressed="false" onclick="setQuarter('2027-Q2')">Abril–Junio 2027 <span class="cnt" id="cnt-2027-Q2">0</span></button>
+      <button class="q-pill" data-q="2027-Q3" aria-pressed="false" onclick="setQuarter('2027-Q3')">Julio–Septiembre 2027 <span class="cnt" id="cnt-2027-Q3">0</span></button>
+      <button class="q-pill" data-q="2027-Q4" aria-pressed="false" onclick="setQuarter('2027-Q4')">Octubre–Diciembre 2027 <span class="cnt" id="cnt-2027-Q4">0</span></button>
+    </div>
+
+    <div class="cat-bar" role="region" aria-label="Ordenar y filtrar por categoría">
+      <span class="label">Categorías (orden):</span>
+      <button class="c-pill" data-c="ALL" aria-pressed="true" onclick="setCat('ALL')" style="background:#001733;color:#fff;">Todas</button>
+      <button class="c-pill c-Congreso" data-c="Congreso" aria-pressed="false" onclick="setCat('Congreso')">1. Congreso</button>
+      <button class="c-pill c-Conferencia" data-c="Conferencia" aria-pressed="false" onclick="setCat('Conferencia')">2. Conferencia</button>
+      <button class="c-pill c-Simposio" data-c="Simposio" aria-pressed="false" onclick="setCat('Simposio')">3. Simposio</button>
+      <button class="c-pill c-Seminario" data-c="Seminario" aria-pressed="false" onclick="setCat('Seminario')">4. Seminario</button>
+      <button class="c-pill c-Investigacion" data-c="Convocatoria de investigación" aria-pressed="false" onclick="setCat('Convocatoria de investigación')">5. Convocatoria de investigación</button>
+      <button class="c-pill c-Beca" data-c="Beca / intercambio" aria-pressed="false" onclick="setCat('Beca / intercambio')">6. Beca / intercambio</button>
+    </div>
+
+    <div class="filters-box" role="search">
+      <input id="f-q" type="search" placeholder="Buscar por palabra clave, sede u organizador..." oninput="renderEvents()">
+      <select id="f-area" onchange="renderEvents()">
+        <option value="">Todas las áreas temáticas</option>
+        <option value="educacion">Educación</option>
+        <option value="inclusiva">Educación inclusiva</option>
+        <option value="cientifica">Educación científica</option>
+        <option value="ia">Inteligencia Artificial</option>
+        <option value="filosofia">Filosofía</option>
+        <option value="salud">Salud</option>
+        <option value="bienestar">Bienestar</option>
+      </select>
+      <select id="f-mod" onchange="renderEvents()">
+        <option value="">Todas las modalidades</option>
+        <option value="Presencial">Presencial</option>
+        <option value="Híbrida">Híbrida</option>
+        <option value="Virtual">Virtual</option>
+      </select>
+      <select id="f-prog" onchange="renderEvents()">
+        <option value="">Todos los programas de grado</option>
+        <option value="EI">Educación Inicial</option>
+        <option value="P1">Primaria Primer Ciclo</option>
+        <option value="P2">Primaria Segundo Ciclo</option>
+        <option value="LEL">Lengua Española y Literatura</option>
+        <option value="CS">Ciencias Sociales</option>
+        <option value="MF">Matemática y Física</option>
+        <option value="BQ">Biología y Química</option>
+        <option value="EF">Educación Física</option>
+        <option value="ING">Inglés</option>
+        <option value="EEI">Educación Especial e Inclusiva</option>
+        <option value="ART">Educación Artística</option>
+        <option value="OE">Orientación Escolar</option>
+        <option value="PSE">Psicología Educativa</option>
+        <option value="BIB">Bibliotecología</option>
+      </select>
+      <button class="btn-clear" type="button" onclick="clearFilters()">Limpiar</button>
+    </div>
+
+    <div id="events-container" class="cards-stack"></div>
+  </main>
+
+  <footer class="inst-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="footer-logo-wrap"><img src="assets/logo-isfodosu-ministerio.png" alt="ISFODOSU"></div>
+        <div style="margin-top:8px;"><strong>ISFODOSU · Recinto Luis Napoleón Núñez Molina</strong></div>
+        <div style="color:#f87171;font-weight:700;">División de Investigación</div>
+        <div>Coordinador: Newman Zambrano</div>
+      </div>
+      <div>
+        <h4>Enlaces institucionales</h4>
+        <a href="presentacion.html">Presentación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/presentacion" target="_blank" rel="noopener">Dirección de Investigación</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias-internas-pi" target="_blank" rel="noopener">Convocatorias Internas PI</a>
+        <a href="https://www.isfodosu.edu.do/index.php/investigacion/convocatorias" target="_blank" rel="noopener">Convocatorias Internas PID</a>
+        <a href="https://observatoriocientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Observatorio Científico</a>
+        <a href="https://portalcientifico.isfodosu.edu.do/" target="_blank" rel="noopener">Portal Científico</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc-Wwr9UROUeIbC1OEN-rYFjZO5kFtnqKSmRC3wen8mYOqWyg/viewform" target="_blank" rel="noopener">Registro de productividad científica</a>
+      </div>
+      <div>
+        <h4>Cartelera</h4>
+        <a href="#vigentes">Todas las convocatorias vigentes</a>
+        <a href="presentacion.html#programas-grado">Programas de grado RLNNM</a>
+        <a href="sugerir.html">Sugerir un evento</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const EMBEDDED_OPEN = null;
+    const AREA_LABELS = {
+      educacion: "Educación", inclusiva: "Educación inclusiva", cientifica: "Educación científica",
+      ia: "Inteligencia Artificial", filosofia: "Filosofía", salud: "Salud", bienestar: "Bienestar"
+    };
+    const CAT_ORDER = {
+      "Congreso": 1, "Conferencia": 2, "Simposio": 3, "Seminario": 4,
+      "Convocatoria de investigación": 5, "Beca / intercambio": 6
+    };
+    function catClass(t) {
+      if (t === "Convocatoria de investigación") return "cat-Investigacion";
+      if (t === "Beca / intercambio") return "cat-Beca";
+      return "cat-" + (t || "Congreso");
+    }
+    let OPEN_EVENTS = [];
+    let ACTIVE_Q = "ALL";
+    let ACTIVE_C = "ALL";
+    const TODAY = new Date("2026-12-28T00:00:00-04:00");
+
+    let DUA_SCALE = 100;
+    function toggleA11yPanel() {
+      const p = document.getElementById("dua-panel");
+      if (p) p.hidden = !p.hidden;
+    }
+    function setDuaTheme(mode) {
+      document.body.classList.remove("high-contrast", "dark-mode", "sepia");
+      if (mode !== "normal") document.body.classList.add(mode);
+    }
+    function stepFont(dir) {
+      if (dir === 0) DUA_SCALE = 100;
+      else DUA_SCALE = Math.max(85, Math.min(140, DUA_SCALE + dir * 10));
+      document.documentElement.style.fontSize = DUA_SCALE + "%";
+    }
+    function toggleSpacing() {
+      document.body.classList.toggle("dua-wide");
+    }
+    function toggleUnderlines() {
+      document.body.classList.toggle("dua-links");
+    }
+    function toggleMotion() {
+      document.body.classList.toggle("dua-reduce-motion");
+    }
+
+    function daysUntil(isoDate) {
+      if (!isoDate) return null;
+      const target = new Date(isoDate + "T23:59:59-04:00");
+      return Math.ceil((target - TODAY) / (1000 * 60 * 60 * 24));
+    }
+    function formatDateEs(isoDate) {
+      if (!isoDate) return "Por confirmar";
+      return new Date(isoDate + "T12:00:00-04:00").toLocaleDateString("es-DO", { day: "numeric", month: "long", year: "numeric" });
+    }
+    function setQuarter(q) {
+      ACTIVE_Q = q;
+      document.querySelectorAll(".q-pill").forEach(btn => btn.setAttribute("aria-pressed", btn.dataset.q === q));
+      renderEvents();
+    }
+    function setCat(c) {
+      ACTIVE_C = c;
+      document.querySelectorAll(".c-pill").forEach(btn => btn.setAttribute("aria-pressed", btn.dataset.c === c));
+      renderEvents();
+    }
+    function clearFilters() {
+      document.getElementById("f-q").value = "";
+      document.getElementById("f-area").value = "";
+      document.getElementById("f-mod").value = "";
+      document.getElementById("f-prog").value = "";
+      setCat("ALL");
+      setQuarter("ALL");
+    }
+    function updateCounters() {
+      document.getElementById("nav-open-cnt").textContent = OPEN_EVENTS.length;
+      document.getElementById("cnt-ALL").textContent = OPEN_EVENTS.length;
+      ["2027-Q1", "2027-Q2", "2027-Q3", "2027-Q4"].forEach(q => {
+        const el = document.getElementById("cnt-" + q);
+        if (el) el.textContent = OPEN_EVENTS.filter(e => e.quarter === q).length;
+      });
+    }
+    function renderEvents() {
+      const q = (document.getElementById("f-q").value || "").toLowerCase();
+      const area = document.getElementById("f-area").value;
+      const mod = document.getElementById("f-mod").value;
+      const prog = document.getElementById("f-prog").value;
+
+      const list = OPEN_EVENTS.filter(ev => {
+        if (ACTIVE_Q !== "ALL" && ev.quarter !== ACTIVE_Q) return false;
+        if (ACTIVE_C !== "ALL" && (ev.type || "Congreso") !== ACTIVE_C) return false;
+        if (area && !(ev.areas || []).includes(area)) return false;
+        if (mod && (ev.modality || "").toLowerCase() !== mod.toLowerCase()) return false;
+        if (prog && !(ev.programs || []).includes(prog) && !(ev.programs || []).some(p => p.startsWith("Todos"))) return false;
+        if (q) {
+          const hay = `${ev.name} ${ev.organizer||""} ${ev.location||""} ${ev.summary||""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }).sort((a, b) => {
+        const oa = CAT_ORDER[a.type] || 99;
+        const ob = CAT_ORDER[b.type] || 99;
+        if (oa !== ob) return oa - ob;
+        return (a.deadline_date || "9999").localeCompare(b.deadline_date || "9999");
+      });
+
+      const container = document.getElementById("events-container");
+      if (!list.length) {
+        const qLabel = ACTIVE_Q === "2027-Q4"
+          ? "Aún no hay convocatorias verificadas publicadas para Octubre–Diciembre 2027. Puedes proponer eventos desde <a href='sugerir.html'>Sugerir un evento</a> para revisión del coordinador."
+          : "No hay convocatorias que coincidan con los filtros seleccionados.";
+        container.innerHTML = `<div class="ev-card"><p style="margin:0;">${qLabel}</p></div>`;
+        return;
+      }
+
+      container.innerHTML = list.map(ev => {
+        const dLeft = daysUntil(ev.deadline_date);
+        let cdHtml = "";
+        if (dLeft !== null) {
+          const cls = dLeft <= 15 ? "countdown-pill" : "countdown-pill amber";
+          const txt = dLeft > 0 ? `Faltan ${dLeft} días` : (dLeft === 0 ? "Cierra hoy" : "Plazo vencido");
+          cdHtml = `<span class="${cls}">${txt}</span>`;
+        }
+        const areaChips = (ev.areas || []).map(a => `<span class="chip a-${a}">${AREA_LABELS[a] || a}</span>`).join("");
+        const propChips = (ev.proposals || []).map(p => `<span class="chip">${p}</span>`).join("");
+        const otherRows = (ev.other_dates || []).map(od => `<div class="date-strip"><strong>${od.label}</strong><div>${od.value}</div></div>`).join("");
+
+        return `
+          <article class="ev-card ${ev.featured ? 'featured' : ''}">
+            <div class="ev-grid">
+              <div class="deadline-box">
+                <div class="deadline-kicker">${ev.deadline_label || 'PRÓXIMO CIERRE · ENVÍO DE PROPUESTAS'}</div>
+                <div class="deadline-date">${formatDateEs(ev.deadline_date)}</div>
+                <div class="deadline-sub">UTC-4</div>
+                ${cdHtml}
+              </div>
+              <div>
+                <div class="ev-meta"><span class="cat-badge ${catClass(ev.type)}">${ev.type || 'Congreso'}</span>${ev.edition || ''} · ${ev.location || 'Por confirmar'} · ${ev.modality || 'No indicada'}</div>
+                <h2 class="ev-title">${ev.name}</h2>
+                <div class="ev-org">${ev.organizer || ''}</div>
+                <div class="chips">${areaChips}${propChips}</div>
+                <div class="ev-actions">
+                  <a class="btn-primary" href="${ev.url || '#'}" target="_blank" rel="noopener">Convocatoria oficial</a>
+                  ${ev.submit_url ? `<a class="btn-outline" href="${ev.submit_url}" target="_blank" rel="noopener">Enviar propuesta</a>` : ''}
+                </div>
+              </div>
+            </div>
+            <details class="ev-details">
+              <summary>Ver plazos, fechas y detalles</summary>
+              <div class="detail-body">
+                <div class="kv-grid">
+                  <div class="kv-k">Categoría</div><div>${ev.type || 'Congreso'}</div>
+                  <div class="kv-k">Entidad organizadora</div><div>${ev.organizer || 'Por confirmar'}</div>
+                  <div class="kv-k">Sede</div><div>${ev.location || 'Por confirmar'}</div>
+                  <div class="kv-k">Modalidad</div><div>${ev.modality || 'No indicada'}</div>
+                  <div class="kv-k">Fecha de envío de propuestas como ponente</div><div><strong>${formatDateEs(ev.deadline_date)}</strong>${ev.deadline_text ? ` — ${ev.deadline_text}` : ''}</div>
+                  <div class="kv-k">Fechas del evento</div><div>${ev.dates_text || 'Por confirmar'}</div>
+                </div>
+                ${otherRows}
+                <p style="margin:12px 0 4px;">${ev.summary || ''}</p>
+              </div>
+            </details>
+          </article>
+        `;
+      }).join("");
+    }
+    async function init() {
+      if (EMBEDDED_OPEN) {
+        OPEN_EVENTS = EMBEDDED_OPEN;
+      } else {
+        const r1 = await fetch("data/events.json?_=" + Date.now());
+        OPEN_EVENTS = (await r1.json()).events || [];
+      }
+      updateCounters();
+      renderEvents();
+    }
+    init();
+  </script>
+</body>
+</html>
