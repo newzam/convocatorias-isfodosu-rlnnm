@@ -1,18 +1,985 @@
 {
+  "updated_at": "2026-12-28",
   "sources": [
     {
-      "id": "ccie-isfodosu",
-      "name": "ISFODOSU · Congreso Caribeño de Investigación Educativa",
-      "url": "https://congresos.isfodosu.edu.do/index.php/ccie",
-      "timezone": "America/Santo_Domingo",
-      "areas": ["educacion", "cientifica", "ia", "inclusiva"]
+      "id": "F01",
+      "name": "Congresos ISFODOSU – Congreso Caribeño de Investigación Educativa (CCIE)",
+      "url": "https://congresos.isfodosu.edu.do",
+      "type": "Congreso recurrente + actas",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica",
+        "ia"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "RD / Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso propio del ISFODOSU; la 5.ª edición (2025) reunió ~400 docentes de 13 países. Ejes: formación docente, IA, inclusión, desarrollo sostenible. Actas indexadas."
     },
     {
-      "id": "mescyt-cic",
-      "name": "MESCyT · Congreso Internacional de Investigación Científica",
-      "url": "https://mescyt.gob.do/noticias/",
-      "timezone": "America/Santo_Domingo",
-      "areas": ["cientifica", "educacion", "ia", "salud"]
+      "id": "F02",
+      "name": "OEI – Organización de Estados Iberoamericanos (noticias y eventos)",
+      "url": "https://oei.int",
+      "type": "Organismo internacional",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica",
+        "ia",
+        "bienestar"
+      ],
+      "programs": [
+        "EI",
+        "P1",
+        "P2",
+        "EEI",
+        "ART",
+        "M-EI",
+        "M-GOE",
+        "E-EA"
+      ],
+      "coverage": "Iberoamérica (22 países)",
+      "language": "ES / PT",
+      "notes": "Foros y congresos regionales: IA y liderazgo educativo (foro en RD), educación artística (Artes para la Paz, OASIS «educación artística, paz y bienestar»), primera infancia, ciencia. Revisar también la oficina de la OEI en RD."
+    },
+    {
+      "id": "F03",
+      "name": "CLACSO – Agenda mensual de Grupos de Trabajo",
+      "url": "https://www.clacso.org",
+      "type": "Red académica (agenda)",
+      "areas": [
+        "educacion",
+        "filosofia"
+      ],
+      "programs": [
+        "CS",
+        "M-CSIE"
+      ],
+      "coverage": "América Latina y el Caribe",
+      "language": "ES / PT",
+      "notes": "Agenda mensual con seminarios, congresos, cursos y call for papers en ciencias sociales, educación y pensamiento crítico."
+    },
+    {
+      "id": "F04",
+      "name": "CEIED – Universidade Lusófona (eventos)",
+      "url": "https://www.ceied.ulusofona.pt/en/events",
+      "type": "Agenda de centro de investigación",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "CS",
+        "M-CSIE",
+        "M-GOE"
+      ],
+      "coverage": "Iberoamérica / Portugal",
+      "language": "PT / EN / ES",
+      "notes": "Difunde congresos iberoamericanos de educación comparada e historia de la educación (p. ej., CIHELA 2027)."
+    },
+    {
+      "id": "F05",
+      "name": "UPF – CLIK: Jornadas y congresos de educación",
+      "url": "https://www.upf.edu/web/clik/jornadas-congresos",
+      "type": "Agenda curada",
+      "areas": [
+        "educacion",
+        "ia"
+      ],
+      "programs": [
+        "P1",
+        "P2",
+        "ING",
+        "M-GOE"
+      ],
+      "coverage": "España / América Latina",
+      "language": "ES / EN",
+      "notes": "Calendario anual de congresos de innovación docente (IFE Tec de Monterrey, ICON-edu, FECIES, ICED, etc.)."
+    },
+    {
+      "id": "F06",
+      "name": "CENID – Congresos virtuales internacionales",
+      "url": "https://www.cenid.org.mx",
+      "type": "Organizador recurrente",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "P1",
+        "P2",
+        "M-CSIE",
+        "M-GOE"
+      ],
+      "coverage": "Iberoamérica (virtual)",
+      "language": "ES",
+      "notes": "Congresos virtuales anuales sobre formación docente y evaluación educativa (CIFD) y cuerpos académicos (CAGI). Buena opción de bajo costo para ponencias."
+    },
+    {
+      "id": "F07",
+      "name": "Grupo CIEG / REDICIEG – Congreso EDU_INNOVA",
+      "url": "https://grupocieg.org",
+      "type": "Organizador recurrente",
+      "areas": [
+        "educacion",
+        "ia",
+        "bienestar"
+      ],
+      "programs": [
+        "P1",
+        "P2",
+        "M-GOE"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso Iberoamericano de Educación para la Innovación (11.ª ed. 2026); área 1 dedicada a IA y aprendizaje; la edición 2025 incluyó autocuidado y bienestar escolar."
+    },
+    {
+      "id": "F08",
+      "name": "EasyChair – Call for Papers (buscador por tema)",
+      "url": "https://easychair.org/cfp",
+      "type": "Agregador de CFP",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica",
+        "ia",
+        "salud"
+      ],
+      "programs": [
+        "BQ",
+        "MF",
+        "M-CSIE",
+        "todos"
+      ],
+      "coverage": "Global (filtrar por país)",
+      "language": "EN / ES / PT",
+      "notes": "Buscar por temas como «artificial intelligence in education» o «educación». Aparecen eventos iberoamericanos: ieTIC 2027, ECD2026 (educación científica), Conferencia Puertorriqueña de Salud Pública 2027."
+    },
+    {
+      "id": "F09",
+      "name": "WikiCFP",
+      "url": "http://www.wikicfp.com",
+      "type": "Agregador de CFP",
+      "areas": [
+        "educacion",
+        "ia"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT",
+        "BIB"
+      ],
+      "coverage": "Global",
+      "language": "EN",
+      "notes": "Fuerte en IA y computación; usar categorías «education» y «artificial intelligence». Pocas entradas en español."
+    },
+    {
+      "id": "F10",
+      "name": "IBERAMIA – Sociedad Iberoamericana de Inteligencia Artificial",
+      "url": "https://www.iberamia.org",
+      "type": "Sociedad científica",
+      "areas": [
+        "ia"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "EN / ES / PT",
+      "notes": "Conferencia Iberoamericana de IA (19.ª ed., Asunción, 18–20 nov 2026), talleres, concurso de tesis SIMDIA y conferencias abiertas en su canal."
+    },
+    {
+      "id": "F11",
+      "name": "AEPIA – Convocatorias",
+      "url": "https://www.aepia.org",
+      "type": "Sociedad científica",
+      "areas": [
+        "ia"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES / EN",
+      "notes": "Difunde call for papers de IA (IBERAMIA, CAEPIA, IJCAI) y ayudas para asistir a congresos."
+    },
+    {
+      "id": "F12",
+      "name": "Eventos de IA en español (andresospina.co)",
+      "url": "https://andresospina.co/eventos-ia",
+      "type": "Agregador independiente",
+      "areas": [
+        "ia"
+      ],
+      "programs": [
+        "M-GOE",
+        "BIB"
+      ],
+      "coverage": "América Latina",
+      "language": "ES",
+      "notes": "Calendario de eventos de IA con fecha, sede y organizador. Confirmar siempre en la web oficial del evento."
+    },
+    {
+      "id": "F13",
+      "name": "Red Española de Filosofía – Congresos y jornadas",
+      "url": "https://redfilosofia.es",
+      "type": "Red académica",
+      "areas": [
+        "educacion",
+        "filosofia"
+      ],
+      "programs": [
+        "CS",
+        "M-CSIE"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES",
+      "notes": "Publica CFP de congresos, jornadas y revistas de filosofía (p. ej., Congreso Iberoamericano de Filosofía) y encuentros de profesorado de filosofía de secundaria."
+    },
+    {
+      "id": "F14",
+      "name": "PhilEvents (PhilPapers Foundation)",
+      "url": "https://philevents.org",
+      "type": "Agregador global",
+      "areas": [
+        "filosofia"
+      ],
+      "programs": [
+        "CS",
+        "M-CSIE",
+        "M-LEL"
+      ],
+      "coverage": "Global (incluye América Latina)",
+      "language": "EN / ES",
+      "notes": "Calendario mundial de congresos y CFP de filosofía; búsqueda por país y tema, alertas por correo. Incluye eventos en Chile, Perú, Uruguay, etc."
+    },
+    {
+      "id": "F15",
+      "name": "Portal del Hispanismo (Instituto Cervantes)",
+      "url": "https://hispanismo.cervantes.es/congresos-y-cursos",
+      "type": "Base de datos",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "LEL",
+        "M-LEL",
+        "BIB"
+      ],
+      "coverage": "Global (hispanismo)",
+      "language": "ES",
+      "notes": "Miles de congresos, jornadas y CFP de lengua, literatura y enseñanza del español; búsqueda avanzada por tema y año."
+    },
+    {
+      "id": "F16",
+      "name": "IntraMed – Eventos",
+      "url": "https://www.intramed.net",
+      "type": "Agregador de salud",
+      "areas": [
+        "salud"
+      ],
+      "programs": [
+        "EF",
+        "PSE"
+      ],
+      "coverage": "América Latina",
+      "language": "ES",
+      "notes": "Congresos, jornadas y webinars de salud en Latinoamérica. Requiere registro gratuito para ver el detalle."
+    },
+    {
+      "id": "F17",
+      "name": "Resumen de Salud – Calendario Farma-Salud",
+      "url": "https://www.resumendesalud.net",
+      "type": "Agenda anual",
+      "areas": [
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF",
+        "PSE"
+      ],
+      "coverage": "RD, Centroamérica y Caribe",
+      "language": "ES",
+      "notes": "Agenda anual de ~40 congresos médicos en RD y la región, con directorio de sociedades médicas. Incluye contenidos de bienestar."
+    },
+    {
+      "id": "F18",
+      "name": "Infomed – Promoción de eventos (Cuba)",
+      "url": "https://promociondeeventos.sld.cu",
+      "type": "Agregador de salud",
+      "areas": [
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "PSE",
+        "EF"
+      ],
+      "coverage": "Cuba / Caribe",
+      "language": "ES",
+      "notes": "Sitios de congresos del sistema de salud cubano; el Consejo Nacional de Sociedades Científicas publica su plan anual de eventos (instituciones.sld.cu/socientificas)."
+    },
+    {
+      "id": "F19",
+      "name": "RIUPS – Red Iberoamericana de Universidades Promotoras de la Salud",
+      "url": "https://www.paho.org/es/noticias/11-4-2023-se-impulsa-red-nacional-universidades-promotoras-salud",
+      "type": "Red universitaria (OPS)",
+      "areas": [
+        "educacion",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF",
+        "OE",
+        "PSE",
+        "M-GOE"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES / PT",
+      "notes": "Congreso Iberoamericano de Universidades Promotoras de la Salud (periódico); más de 300 universidades en 16 redes nacionales. Buscar por el nombre del congreso."
+    },
+    {
+      "id": "F20",
+      "name": "ICSSPE – Eventos",
+      "url": "https://www.icsspe.org/es/events",
+      "type": "Agregador",
+      "areas": [
+        "educacion",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF"
+      ],
+      "coverage": "Global",
+      "language": "ES / EN",
+      "notes": "Eventos de miembros sobre deporte, educación física y ciencias del deporte."
+    },
+    {
+      "id": "F21",
+      "name": "EFDeportes – Lecturas: Educación Física y Deportes",
+      "url": "https://efdeportes.com",
+      "type": "Revista + agenda",
+      "areas": [
+        "educacion",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Revista activa desde 1997 con sección de cursos, congresos y eventos (la agenda puede estar desactualizada; confirmar fechas)."
+    },
+    {
+      "id": "F22",
+      "name": "FEADEF / Revista Retos – Red Global de EF",
+      "url": "https://retos.org",
+      "type": "Federación",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso internacional sobre la enseñanza de la EF y el deporte escolar; incluye deporte inclusivo."
+    },
+    {
+      "id": "F23",
+      "name": "FISEM / Revista Unión",
+      "url": "https://www.revistaunion.org.fespm.es",
+      "type": "Federación",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT",
+        "P1",
+        "P2"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES / PT",
+      "notes": "Federación que convoca el CIBEM (Congreso Iberoamericano de Educación Matemática, cada 4 años)."
+    },
+    {
+      "id": "F24",
+      "name": "CIAEM-IACME – Comité Interamericano de Educación Matemática",
+      "url": "https://xvii.ciaem-iacme.org",
+      "type": "Comité interamericano",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT",
+        "P2"
+      ],
+      "coverage": "Américas",
+      "language": "ES / PT / EN",
+      "notes": "XVII CIAEM: Barranquilla, 27 jun–3 jul 2027."
+    },
+    {
+      "id": "F25",
+      "name": "CLAME – Reunión Latinoamericana de Matemática Educativa (RELME)",
+      "url": "https://clame-relme.org",
+      "type": "Comité latinoamericano",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT"
+      ],
+      "coverage": "América Latina",
+      "language": "ES",
+      "notes": "Reunión anual de matemática educativa (2026: La Habana)."
+    },
+    {
+      "id": "F26",
+      "name": "Revista Enseñanza de las Ciencias – Congreso Int. de Investigación en Didáctica de las Ciencias",
+      "url": "https://ensciencias.uab.cat",
+      "type": "Revista + congreso",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "BQ",
+        "MF",
+        "P2"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso de referencia en didáctica de las ciencias (XII ed., Valencia 2025); seguir anuncios en la revista."
+    },
+    {
+      "id": "F27",
+      "name": "CIIE – Congreso Iberoamericano de Indagación Científica (UPLA)",
+      "url": "https://upla.cl/indagacionenciencias",
+      "type": "Congreso",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "BQ",
+        "MF",
+        "P1",
+        "P2",
+        "EI"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES / PT",
+      "notes": "Edición nov 2026 en Valparaíso (Chile); seguir para la próxima convocatoria."
+    },
+    {
+      "id": "F28",
+      "name": "CENEAM (MITECO) – Congresos de educación ambiental",
+      "url": "https://miteco.gob.es/es/ceneam/formacion-ambiental/congresos/congreso-iberoamericano-de-educacion-ambiental.html",
+      "type": "Agenda oficial",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "salud"
+      ],
+      "programs": [
+        "E-EA",
+        "BQ",
+        "CS"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Recoge congresos de educación ambiental, incluido el Congreso Iberoamericano de Educación Ambiental (ejes con salud ambiental)."
+    },
+    {
+      "id": "F29",
+      "name": "Decidimos Educación Inclusiva (UMA) – movimiento «Quererla es Crearla»",
+      "url": "https://decidimoseducacioninclusiva.uma.es",
+      "type": "Red",
+      "areas": [
+        "educacion",
+        "inclusiva"
+      ],
+      "programs": [
+        "EEI",
+        "OE",
+        "PSE"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Organizó el 1.er Congreso Iberoamericano sobre Educación Inclusiva como Movimiento Social (Asunción, abr 2026), con UNESCO y RIINEE."
+    },
+    {
+      "id": "F30",
+      "name": "RIINEE – Red Intergubernamental Iberoamericana de Educación Especial e Inclusiva",
+      "url": "https://www.educacionfpydeportes.gob.es",
+      "type": "Red intergubernamental",
+      "areas": [
+        "educacion",
+        "inclusiva"
+      ],
+      "programs": [
+        "EEI",
+        "OE"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Jornadas de Cooperación Educativa sobre Educación Especial e Inclusión y Foro Iberoamericano de Inclusión Educativa; pasantías en educación inclusiva."
+    },
+    {
+      "id": "F31",
+      "name": "AEOP – Asociación Española de Orientación y Psicopedagogía",
+      "url": "https://www.aeop.es",
+      "type": "Asociación",
+      "areas": [
+        "educacion",
+        "bienestar"
+      ],
+      "programs": [
+        "OE",
+        "PSE"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso «La Orientación a lo Largo de la Vida»; su revista REOP publica agenda de congresos de orientación (COPOE, AIDIPE, CIOU)."
+    },
+    {
+      "id": "F32",
+      "name": "Infocop – Consejo General de la Psicología",
+      "url": "https://www.infocop.es",
+      "type": "Portal de noticias",
+      "areas": [
+        "educacion",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "PSE",
+        "OE"
+      ],
+      "coverage": "España / Europa",
+      "language": "ES",
+      "notes": "Jornadas de salud mental en contextos educativos y convocatorias de congresos de psicología."
+    },
+    {
+      "id": "F33",
+      "name": "AIDIPE – Asociación Interuniversitaria de Investigación Pedagógica",
+      "url": "https://aidipe.org",
+      "type": "Asociación",
+      "areas": [
+        "educacion",
+        "bienestar"
+      ],
+      "programs": [
+        "M-CSIE",
+        "PSE"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso Internacional de Investigación Educativa (2026: tecnología, sostenibilidad y bienestar)."
+    },
+    {
+      "id": "F34",
+      "name": "OMEP – Organización Mundial para la Educación Preescolar",
+      "url": "https://omepworld.org",
+      "type": "Organización mundial",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "bienestar"
+      ],
+      "programs": [
+        "EI",
+        "M-EI"
+      ],
+      "coverage": "Global / América Latina",
+      "language": "ES / EN",
+      "notes": "Congresos y asambleas sobre primera infancia; vicepresidencia regional para América Latina."
+    },
+    {
+      "id": "F35",
+      "name": "J-PAL América Latina y el Caribe – Eventos",
+      "url": "https://www.povertyactionlab.org",
+      "type": "Centro de investigación",
+      "areas": [
+        "educacion",
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EI",
+        "M-EI"
+      ],
+      "coverage": "América Latina y el Caribe",
+      "language": "ES",
+      "notes": "Comunidad de Práctica en Desarrollo Infantil Temprano (con UNICEF y UVG): webinars sobre primera infancia."
+    },
+    {
+      "id": "F36",
+      "name": "TESOL International – Convention",
+      "url": "https://www.tesol.org/convention",
+      "type": "Asociación",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "ING"
+      ],
+      "coverage": "EE. UU. / global",
+      "language": "EN",
+      "notes": "Convención anual (2027: Houston, 15–18 mar) y convención virtual."
+    },
+    {
+      "id": "F37",
+      "name": "UNICDA – Annual Conference for Teachers of English / DR-TESOL",
+      "url": "https://unicda.edu.do",
+      "type": "Congreso recurrente",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "ING"
+      ],
+      "coverage": "República Dominicana",
+      "language": "EN / ES",
+      "notes": "Conferencia anual de profesores de inglés con la Embajada de EE. UU.; DR-TESOL celebra convención internacional anual en Santo Domingo."
+    },
+    {
+      "id": "F38",
+      "name": "RedArtes – Congreso Iberoamericano de Educación Artística (MinCulturas Colombia / OEI)",
+      "url": "https://www.mincultura.gov.co/despacho/congreso-artes-para-la-paz",
+      "type": "Congreso + red",
+      "areas": [
+        "educacion",
+        "bienestar"
+      ],
+      "programs": [
+        "ART"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Bogotá, mayo 2026; creó la Red Iberoamericana de Educación Artística y Cultural (RedArtes)."
+    },
+    {
+      "id": "F39",
+      "name": "CERLALC – SIRBI (bibliotecas públicas y escolares)",
+      "url": "https://cerlalc.org",
+      "type": "Organismo regional",
+      "areas": [
+        "educacion",
+        "inclusiva"
+      ],
+      "programs": [
+        "BIB",
+        "LEL"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES",
+      "notes": "Encuentros de sistemas nacionales de bibliotecas con foco en inclusión y equidad; lectura y escritura."
+    },
+    {
+      "id": "F40",
+      "name": "IFLA – Events",
+      "url": "https://www.ifla.org/events",
+      "type": "Federación internacional",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "BIB"
+      ],
+      "coverage": "Global",
+      "language": "EN / ES",
+      "notes": "Congreso Mundial de Bibliotecas e Información y eventos de secciones regionales."
+    },
+    {
+      "id": "F41",
+      "name": "Ibermemoria – Encuentro Iberoamericano de Archivos",
+      "url": "https://ibermemoria.org",
+      "type": "Programa iberoamericano",
+      "areas": [
+        "ia"
+      ],
+      "programs": [
+        "BIB",
+        "CS"
+      ],
+      "coverage": "Iberoamérica",
+      "language": "ES / PT",
+      "notes": "Encuentros sobre IA en la preservación de archivos sonoros, fotográficos y audiovisuales (CDMX, sep 2026)."
+    },
+    {
+      "id": "F42",
+      "name": "UNLP – Portal de congresos FaHCE",
+      "url": "https://congresos.fahce.unlp.edu.ar",
+      "type": "Portal universitario",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "BIB",
+        "EF",
+        "LEL",
+        "CS"
+      ],
+      "coverage": "Argentina / América Latina",
+      "language": "ES",
+      "notes": "Congreso de Educación Física, Jornadas de investigación en Bibliotecología, sede del CIHELA 2027."
+    },
+    {
+      "id": "F43",
+      "name": "Even3",
+      "url": "https://www.even3.com.br",
+      "type": "Plataforma de eventos",
+      "areas": [
+        "educacion",
+        "salud"
+      ],
+      "programs": [
+        "Varios"
+      ],
+      "coverage": "Brasil / América Latina",
+      "language": "PT / ES",
+      "notes": "Plataforma donde se publican congresos iberoamericanos de educación y salud; buscador por área."
+    },
+    {
+      "id": "F44",
+      "name": "Sociedad Española de Pedagogía – Congreso Iberoamericano de Pedagogía",
+      "url": "https://www.sepedagogia.es",
+      "type": "Sociedad científica",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "M-CSIE",
+        "M-GOE"
+      ],
+      "coverage": "España / Iberoamérica",
+      "language": "ES",
+      "notes": "Congreso Iberoamericano de Pedagogía (X ed., Univ. Iberoamericana CDMX, 2023); seguir para la próxima."
+    },
+    {
+      "id": "R01",
+      "name": "Erasmus+ Funding Calls (UE)",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "type": "Organismo multilateral",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "ia",
+        "inclusiva"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "Internacional / UE",
+      "language": "EN / ES",
+      "notes": "CBHE, KA171, Teacher Academies, Cooperation Partnerships y Virtual Exchanges."
+    },
+    {
+      "id": "R02",
+      "name": "OEA – Becas y convocatorias",
+      "url": "https://www.oas.org/es/becas/",
+      "type": "Organismo multilateral",
+      "areas": [
+        "educacion",
+        "ia",
+        "cientifica"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "Américas",
+      "language": "ES / EN",
+      "notes": "Becas, desarrollo profesional y certificados."
+    },
+    {
+      "id": "R03",
+      "name": "UNESCO – Aplicaciones y nominaciones",
+      "url": "https://www.unesco.org/es/applications-and-nominations",
+      "type": "Organismo multilateral",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "inclusiva"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "Global",
+      "language": "ES / EN / FR",
+      "notes": "Premios, becas y nominaciones científicas."
+    },
+    {
+      "id": "R04",
+      "name": "IDEICE – Convocatorias CTRI",
+      "url": "https://ideice.gob.do",
+      "type": "Investigación nacional",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "República Dominicana",
+      "language": "ES",
+      "notes": "Financiamiento de investigaciones educativas en RD."
+    },
+    {
+      "id": "R05",
+      "name": "EERA / ECER – Congresos de investigación educativa",
+      "url": "https://eera-ecer.de",
+      "type": "Asociación científica",
+      "areas": [
+        "educacion",
+        "ia",
+        "inclusiva"
+      ],
+      "programs": [
+        "M-CSIE",
+        "M-GOE"
+      ],
+      "coverage": "Europa / Internacional",
+      "language": "EN",
+      "notes": "Call for Proposals anual ECER."
+    },
+    {
+      "id": "R06",
+      "name": "ConfFinder – Directorio CFP",
+      "url": "https://www.conffinder.com",
+      "type": "Agregador de CFP",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "ia"
+      ],
+      "programs": [
+        "Varios"
+      ],
+      "coverage": "Global",
+      "language": "EN",
+      "notes": "Índice ordenado por tiempo restante hasta el cierre."
+    },
+    {
+      "id": "R07",
+      "name": "CallForPaper.org",
+      "url": "https://www.callforpaper.org/search",
+      "type": "Agregador de CFP",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "ia",
+        "filosofia"
+      ],
+      "programs": [
+        "Varios"
+      ],
+      "coverage": "Global",
+      "language": "EN / ES",
+      "notes": "Congresos, seminarios y números especiales por área y modalidad."
+    },
+    {
+      "id": "R08",
+      "name": "CFPList",
+      "url": "https://www.cfplist.com",
+      "type": "Agregador de CFP",
+      "areas": [
+        "educacion",
+        "filosofia"
+      ],
+      "programs": [
+        "CS",
+        "M-CSIE",
+        "LEL"
+      ],
+      "coverage": "Global",
+      "language": "EN",
+      "notes": "Fuerte en humanidades, filosofía, educación crítica y libros colectivos."
+    },
+    {
+      "id": "R09",
+      "name": "2811 Academy – Congresos de Educación Superior",
+      "url": "https://2811academy.com/es/congresos/",
+      "type": "Agenda curada",
+      "areas": [
+        "educacion",
+        "ia"
+      ],
+      "programs": [
+        "M-GOE",
+        "M-CSIE"
+      ],
+      "coverage": "América Latina / Global",
+      "language": "ES",
+      "notes": "IFE Conference, KHIPU 2027, EAIE, NAFSA."
+    },
+    {
+      "id": "R10",
+      "name": "Docentes 2.0 – Eventos",
+      "url": "https://docentes20.com/eventos/",
+      "type": "Agenda curada",
+      "areas": [
+        "educacion",
+        "ia"
+      ],
+      "programs": [
+        "Todos los programas"
+      ],
+      "coverage": "Iberoamérica (virtual)",
+      "language": "ES",
+      "notes": "Encuentros virtuales en español sobre TAC e innovación docente."
+    },
+    {
+      "id": "R11",
+      "name": "CODATA / RDA – International Data Week",
+      "url": "https://codata.org",
+      "type": "Organismo científico",
+      "areas": [
+        "cientifica",
+        "ia"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT"
+      ],
+      "coverage": "Global",
+      "language": "EN",
+      "notes": "SciDataCon e IDW 2027."
+    },
+    {
+      "id": "R12",
+      "name": "ISC – High Performance Computing",
+      "url": "https://isc-hpc.com",
+      "type": "Congreso científico",
+      "areas": [
+        "cientifica",
+        "ia"
+      ],
+      "programs": [
+        "MF",
+        "M-MAT"
+      ],
+      "coverage": "Global",
+      "language": "EN",
+      "notes": "Research Posters y talleres de ciencia computacional."
     }
   ]
 }

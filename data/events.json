@@ -1,4 +1,394 @@
 {
   "updated_at": "2026-12-28",
-  "events": []
+  "default_quarter": "ALL",
+  "events": [
+    {
+      "id": "C02",
+      "name": "IV Congreso Internacional de Divulgación de la Investigación Educativa y la Intervención Pedagógica (CIDIEIP)",
+      "start_date": "2027-01-21",
+      "dates_text": "21–22 ene 2027",
+      "location": "Zacatecas (México)",
+      "deadline_text": "Convocatoria abierta; ponencias con dictamen de pares",
+      "url": "https://www.aacademica.org/iv.cidieip",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "ia",
+        "bienestar"
+      ],
+      "programs": [
+        "EF",
+        "ART",
+        "LEL",
+        "MF",
+        "PSE",
+        "OE"
+      ],
+      "source_id": "—",
+      "state": "open",
+      "type": "Congreso",
+      "edition": "IV edición · 2027",
+      "organizer": "Comité Organizador CIDIEIP / Acta Académica",
+      "modality": "Presencial",
+      "language": "Español",
+      "proposals": [
+        "Ponencia",
+        "Dictamen de pares"
+      ],
+      "deadline_date": "2027-01-10",
+      "deadline_label": "PRÓXIMO CIERRE · ENVÍO DE PONENCIAS",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Convocatoria abierta; ponencias con dictamen de pares.",
+      "publication": "Publicación en memorias del evento",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "21–22 de enero de 2027"
+        }
+      ],
+      "summary": "Espacio iberoamericano para la divulgación de la investigación educativa y la intervención pedagógica."
+    },
+    {
+      "id": "C03",
+      "name": "ieTIC 2027 – XIII Conferencia Ibérica de Innovación en la Educación con TIC (REA y Diseño Universal de Aprendizaje)",
+      "start_date": "2027-02-11",
+      "dates_text": "11–12 feb 2027",
+      "location": "Salamanca (España) – híbrido",
+      "deadline_text": "Textos completos (opcional) hasta 30 mar 2027",
+      "url": "https://ietic2027.usal.es",
+      "areas": [
+        "educacion",
+        "inclusiva"
+      ],
+      "programs": [
+        "Todas las licenciaturas",
+        "BIB"
+      ],
+      "source_id": "F08",
+      "state": "open",
+      "type": "Conferencia",
+      "edition": "13.ª edición · 2027",
+      "organizer": "Red hispano-lusa UPB, Universidad de Salamanca, Universidade Aberta y UNED",
+      "modality": "Híbrida",
+      "language": "Español / Portugués",
+      "proposals": [
+        "Resumen",
+        "Comunicación",
+        "Texto completo (opcional)"
+      ],
+      "deadline_date": "2027-03-30",
+      "deadline_label": "PLAZO AMPLIADO · TEXTOS COMPLETOS",
+      "extended": true,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Textos completos (opcional) hasta 30 mar 2027.",
+      "publication": "Actas con ISBN / revisión por pares",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "11–12 de febrero de 2027"
+        }
+      ],
+      "summary": "XIII Conferencia Ibérica de Innovación en la Educación con TIC enfocada en REA y Diseño Universal de Aprendizaje."
+    },
+    {
+      "id": "C04",
+      "name": "XX Congreso Nacional y VI Congreso Iberoamericano Internacional de Educación Comparada",
+      "start_date": "",
+      "dates_text": "2027 (fecha por confirmar)",
+      "location": "Universitat de València (España)",
+      "deadline_text": "Propuestas: 1 oct 2026 – 1 mar 2027; notificación final 31 may 2027",
+      "url": "https://www.ceied.ulusofona.pt/en/events/xx-national-congress-of-comparative-education-and-vi-ibero-american-international-congress-of-comparative-education",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "CS"
+      ],
+      "source_id": "F04",
+      "state": "open",
+      "type": "Congreso",
+      "edition": "XX Nacional · VI Iberoamericano · 2027",
+      "organizer": "Universitat de València / SEEC",
+      "modality": "Por confirmar",
+      "language": "Español / Inglés",
+      "proposals": [
+        "Propuesta de comunicación"
+      ],
+      "deadline_date": "2027-03-01",
+      "deadline_label": "PRÓXIMO CIERRE · ENVÍO DE PROPUESTAS",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Propuestas: 1 oct 2026 – 1 mar 2027; notificación final 31 may 2027.",
+      "publication": "Actas del congreso",
+      "other_dates": [
+        {
+          "label": "Notificación final",
+          "value": "31 de mayo de 2027"
+        },
+        {
+          "label": "Celebración",
+          "value": "2027 (fecha por confirmar)"
+        }
+      ],
+      "summary": "Encuentro iberoamericano sobre educación comparada, políticas educativas y cooperación internacional."
+    },
+    {
+      "id": "C05",
+      "name": "TESOL 2027 International Convention & Expo",
+      "start_date": "2027-03-15",
+      "dates_text": "15–18 mar 2027",
+      "location": "Houston (EE. UU.) – fuera de Iberoamérica",
+      "deadline_text": "Inscripción anticipada con descuento hasta 15 feb 2027",
+      "url": "https://www.tesol.org/in-person/",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "ING"
+      ],
+      "source_id": "F36",
+      "state": "open",
+      "type": "Conferencia",
+      "edition": "2027",
+      "organizer": "TESOL International Association",
+      "modality": "Presencial",
+      "language": "Inglés",
+      "proposals": [
+        "Inscripción anticipada"
+      ],
+      "deadline_date": "2027-02-15",
+      "deadline_label": "PRÓXIMO CIERRE · INSCRIPCIÓN ANTICIPADA",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Inscripción anticipada con descuento hasta 15 feb 2027.",
+      "publication": "Programa oficial TESOL 2027",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "15–18 de marzo de 2027"
+        }
+      ],
+      "summary": "Convención internacional líder en enseñanza del idioma inglés y lingüística aplicada."
+    },
+    {
+      "id": "C06",
+      "name": "VII Conferencia Puertorriqueña de Salud Pública (VII-CPSP)",
+      "start_date": "2027-04-27",
+      "dates_text": "27–28 abr 2027",
+      "location": "San Juan (Puerto Rico)",
+      "deadline_text": "Envíos por EasyChair",
+      "url": "https://conferenciasp.rcm.upr.edu",
+      "areas": [
+        "salud",
+        "bienestar"
+      ],
+      "programs": [
+        "EF",
+        "PSE",
+        "OE"
+      ],
+      "source_id": "F08, F19",
+      "state": "open",
+      "type": "Conferencia",
+      "edition": "VII edición · 2027",
+      "organizer": "Universidad de Puerto Rico · Recinto de Ciencias Médicas",
+      "modality": "Presencial",
+      "language": "Español / Inglés",
+      "proposals": [
+        "Resumen (EasyChair)"
+      ],
+      "deadline_date": "2027-03-15",
+      "deadline_label": "PRÓXIMO CIERRE · ENVÍOS EASYCHAIR",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Envíos por EasyChair.",
+      "publication": "Memorias de la VII-CPSP",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "27–28 de abril de 2027"
+        }
+      ],
+      "summary": "Encuentro caribeño sobre salud pública, promoción de la salud y bienestar comunitario."
+    },
+    {
+      "id": "C07",
+      "name": "9.º Simposio Internacional FISOPOL «Prácticas de reparación»",
+      "start_date": "2027-05-27",
+      "dates_text": "27–28 may 2027",
+      "location": "Madrid (CCHS-CSIC)",
+      "deadline_text": "Ver web",
+      "url": "https://www.ipp.csic.es/es/events/topic/congresos",
+      "areas": [
+        "filosofia"
+      ],
+      "programs": [
+        "CS"
+      ],
+      "source_id": "—",
+      "state": "open",
+      "type": "Simposio",
+      "edition": "9.ª edición · 2027",
+      "organizer": "CCHS-CSIC (Instituto de Filosofía)",
+      "modality": "Presencial",
+      "language": "Español",
+      "proposals": [
+        "Ver convocatoria oficial"
+      ],
+      "deadline_date": "2027-04-30",
+      "deadline_label": "PRÓXIMO CIERRE · VER WEB OFICIAL",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q2",
+      "verified_at": "28 dic 2026",
+      "quote": "9.º Simposio Internacional FISOPOL «Prácticas de reparación».",
+      "publication": "Por confirmar",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "27–28 de mayo de 2027"
+        }
+      ],
+      "summary": "Simposio internacional de filosofía política sobre prácticas de reparación y justicia."
+    },
+    {
+      "id": "C08",
+      "name": "XVII CIAEM – Conferencia Interamericana de Educación Matemática",
+      "start_date": "2027-06-27",
+      "dates_text": "27 jun – 3 jul 2027",
+      "location": "Barranquilla (Colombia)",
+      "deadline_text": "Ampliación ponencias abierta hasta 20 ene 2027 (verificar bases)",
+      "url": "https://xvii.ciaem-iacme.org",
+      "areas": [
+        "educacion",
+        "cientifica"
+      ],
+      "programs": [
+        "MF",
+        "P1",
+        "P2"
+      ],
+      "source_id": "F24",
+      "state": "open",
+      "type": "Conferencia",
+      "edition": "XVII edición · 2027",
+      "organizer": "Comité Interamericano de Educación Matemática (CIAEM-IACME)",
+      "modality": "Presencial",
+      "language": "Español / Portugués / Inglés",
+      "proposals": [
+        "Ponencia",
+        "Taller",
+        "Póster"
+      ],
+      "deadline_date": "2027-01-20",
+      "deadline_label": "PRÓXIMO CIERRE · ENVÍO DE PONENCIAS (PLAZO AMPLIADO)",
+      "extended": true,
+      "featured": false,
+      "quarter": "2027-Q1",
+      "verified_at": "28 dic 2026",
+      "quote": "Ampliación ponencias abierta hasta 20 ene 2027 (verificar bases).",
+      "publication": "Actas XVII CIAEM",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "27 de junio al 3 de julio de 2027"
+        }
+      ],
+      "summary": "Principal encuentro interamericano de investigación e innovación en educación matemática."
+    },
+    {
+      "id": "C09",
+      "name": "XVII Congreso Iberoamericano de Historia de la Educación Latinoamericana (CIHELA)",
+      "start_date": "2027-08-04",
+      "dates_text": "4–6 ago 2027",
+      "location": "La Plata (Argentina) – UNLP",
+      "deadline_text": "Ver convocatoria en la web",
+      "url": "https://www.ceied.ulusofona.pt/en/events/xvii-ibero-american-congress-on-the-history-of-latin-american-education-cihela",
+      "areas": [
+        "educacion"
+      ],
+      "programs": [
+        "CS"
+      ],
+      "source_id": "F04, F42",
+      "state": "open",
+      "type": "Congreso",
+      "edition": "XVII edición · 2027",
+      "organizer": "Universidad Nacional de La Plata (UNLP) · FaHCE",
+      "modality": "Presencial",
+      "language": "Español / Portugués",
+      "proposals": [
+        "Ponencia",
+        "Simposio"
+      ],
+      "deadline_date": "2027-05-15",
+      "deadline_label": "PRÓXIMO CIERRE · VER CONVOCATORIA",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q2",
+      "verified_at": "28 dic 2026",
+      "quote": "XVII Congreso Iberoamericano de Historia de la Educación Latinoamericana (CIHELA).",
+      "publication": "Actas CIHELA 2027",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "4–6 de agosto de 2027"
+        }
+      ],
+      "summary": "Congreso iberoamericano dedicado a la historia de la educación latinoamericana."
+    },
+    {
+      "id": "C10",
+      "name": "GICCA 2027 – XII Congreso Iberoamericano de Implantes Cocleares y Ciencias Afines",
+      "start_date": "2027-09-05",
+      "dates_text": "5–8 sep 2027",
+      "location": "Sede por confirmar",
+      "deadline_text": "Ver web",
+      "url": "https://ifosworld.org/events/2027-09-07/",
+      "areas": [
+        "inclusiva",
+        "salud"
+      ],
+      "programs": [
+        "EEI",
+        "PSE"
+      ],
+      "source_id": "—",
+      "state": "open",
+      "type": "Congreso",
+      "edition": "XII edición · 2027",
+      "organizer": "IFOS / Comité GICCA",
+      "modality": "Por confirmar",
+      "language": "Español / Inglés",
+      "proposals": [
+        "Ver convocatoria oficial"
+      ],
+      "deadline_date": "2027-07-15",
+      "deadline_label": "PRÓXIMO CIERRE · VER WEB OFICIAL",
+      "extended": false,
+      "featured": false,
+      "quarter": "2027-Q3",
+      "verified_at": "28 dic 2026",
+      "quote": "GICCA 2027 – XII Congreso Iberoamericano de Implantes Cocleares y Ciencias Afines.",
+      "publication": "Por confirmar",
+      "other_dates": [
+        {
+          "label": "Celebración",
+          "value": "5–8 de septiembre de 2027"
+        }
+      ],
+      "summary": "Encuentro iberoamericano sobre audición, accesibilidad e inclusión educativa y clínica."
+    }
+  ]
 }

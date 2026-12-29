@@ -1,0 +1,243 @@
+{
+  "updated_at": "2026-12-28",
+  "candidates": [
+    {
+      "id": "CAND-CCIE-2027",
+      "name": "6.º Congreso Caribeño de Investigación Educativa (CCIE 2027)",
+      "deadline_date": "2026-12-30",
+      "dates_text": "17–20 mar 2027 (resúmenes hasta 30 dic 2026)",
+      "location": "República Dominicana",
+      "url": "https://congresos.isfodosu.edu.do/",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica",
+        "ia"
+      ],
+      "type": "congreso",
+      "status": "needs_review"
+    },
+    {
+      "id": "PROP-IDEICE-CTRI-2027",
+      "name": "IDEICE · VI Convocatoria CTRI 2027 (Propuestas de investigación)",
+      "deadline_date": "2027-01-28",
+      "dates_text": "Propuestas hasta 28 ene 2027",
+      "location": "República Dominicana",
+      "url": "https://ideice.gob.do/ctri-embed/ctri_2025_2026_2.php",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica"
+      ],
+      "type": "proyecto_investigacion",
+      "status": "needs_review"
+    },
+    {
+      "id": "PROP-ECER-2027",
+      "name": "ECER 2027 · Call for Proposals (Investigación educativa)",
+      "deadline_date": "2027-01-31",
+      "dates_text": "Envíos hasta 31 ene 2027 · Evento 31 ago–3 sep 2027",
+      "location": "Debrecen (Hungría)",
+      "url": "https://eera-ecer.de/fileadmin/user_upload/Documents/ECER_Documents/ECER_2027_Call_for_Proposals.pdf",
+      "areas": [
+        "educacion",
+        "ia",
+        "inclusiva"
+      ],
+      "type": "ponencia_investigacion",
+      "status": "needs_review"
+    },
+    {
+      "id": "PROP-CLACSO-2027",
+      "name": "CLACSO · Convocatorias y concursos de investigación",
+      "deadline_date": "2027-02-01",
+      "dates_text": "Cierres escalonados ene–feb 2027",
+      "location": "América Latina y el Caribe",
+      "url": "https://www.clacso.org/becas/concursos/",
+      "areas": [
+        "educacion",
+        "filosofia"
+      ],
+      "type": "beca_investigacion",
+      "status": "needs_review"
+    },
+    {
+      "id": "ERASMUS-2027-CBHE",
+      "name": "Erasmus+ 2027 · Capacity Building in Higher Education (CBHE)",
+      "deadline_date": "2027-02-09",
+      "dates_text": "Cierre 9 feb 2027 (17:00 CET)",
+      "location": "Internacional / Consorcios UE",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "ia"
+      ],
+      "type": "proyecto_consortium",
+      "status": "needs_review"
+    },
+    {
+      "id": "ERASMUS-2027-KA171",
+      "name": "Erasmus+ 2027 · Movilidad internacional (KA171 / KA131)",
+      "deadline_date": "2027-02-18",
+      "dates_text": "Cierre 18 feb 2027 (12:00 CET)",
+      "location": "Internacional / UE",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "inclusiva"
+      ],
+      "type": "movilidad_academica",
+      "status": "needs_review"
+    },
+    {
+      "id": "ERASMUS-2027-TEACHER-ACAD",
+      "name": "Erasmus+ 2027 · Teacher Academies (STEM/STEAM y formación docente)",
+      "deadline_date": "2027-02-23",
+      "dates_text": "Cierre 23 feb 2027 (17:00 CET)",
+      "location": "Internacional / UE",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "ia",
+        "inclusiva"
+      ],
+      "type": "formacion_docente",
+      "status": "needs_review"
+    },
+    {
+      "id": "ERASMUS-2027-KA2-COOP",
+      "name": "Erasmus+ 2027 · Cooperation Partnerships (Educación y Juventud)",
+      "deadline_date": "2027-03-09",
+      "dates_text": "Cierre 9 mar 2027 (CET)",
+      "location": "Internacional / UE",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "areas": [
+        "educacion",
+        "cientifica",
+        "bienestar"
+      ],
+      "type": "proyecto_consortium",
+      "status": "needs_review"
+    },
+    {
+      "id": "ERASMUS-2027-VIRTUAL-EX",
+      "name": "Erasmus+ 2027 · Virtual Exchanges",
+      "deadline_date": "2027-10-12",
+      "dates_text": "Cierre 12 oct 2027 (17:00 CET)",
+      "location": "Virtual / Internacional",
+      "url": "https://erasmus-plus.ec.europa.eu/funding-calls",
+      "areas": [
+        "educacion",
+        "ia",
+        "inclusiva"
+      ],
+      "type": "intercambio_virtual",
+      "status": "needs_review"
+    },
+    {
+      "id": "OEA-UDD-DLAB-2027",
+      "name": "OEA · dLab Global Innovation and Entrepreneurship (Certificado)",
+      "deadline_date": "2027-01-31",
+      "dates_text": "Cierre 31 ene 2027 · Virtual",
+      "location": "Américas (a distancia)",
+      "url": "https://www.oas.org/es/becas/",
+      "areas": [
+        "educacion",
+        "ia"
+      ],
+      "type": "intercambio_capacitacion",
+      "status": "needs_review"
+    },
+    {
+      "id": "OEI-PREMIO-INN-2027",
+      "name": "OEI · V Premio Iberoamericano de Innovación Educativa 2027",
+      "deadline_date": "2027-03-01",
+      "dates_text": "Cierre 1 mar 2027",
+      "location": "Iberoamérica",
+      "url": "https://indesgua.org.gt/v-premio-iberoamericano-innovacion-educativa-oei/",
+      "areas": [
+        "educacion",
+        "inclusiva",
+        "cientifica",
+        "bienestar"
+      ],
+      "type": "convocatoria_innovacion",
+      "status": "needs_review"
+    },
+    {
+      "id": "ISC-2027-POSTERS",
+      "name": "ISC 2027 · Research Posters (Computación y ciencia de datos)",
+      "deadline_date": "2027-01-20",
+      "dates_text": "Cierre 20 ene 2027",
+      "location": "Internacional",
+      "url": "https://isc-hpc.com/isc-2027-opens-calls-for-the-contributed-program/",
+      "areas": [
+        "cientifica",
+        "ia"
+      ],
+      "type": "congreso_poster",
+      "status": "needs_review"
+    },
+    {
+      "id": "IUPAC-CSC-2027",
+      "name": "IUPAC & CSC 2027 · Engaging Chemistry (Call for Abstracts)",
+      "deadline_date": "2027-02-15",
+      "dates_text": "Cierre 15 feb 2027",
+      "location": "Internacional",
+      "url": "https://chemistryforsustainability.org/community-news/call-abstracts-iupac-and-csc-2027-engaging-chemistry",
+      "areas": [
+        "cientifica",
+        "educacion"
+      ],
+      "type": "congreso_resumenes",
+      "status": "needs_review"
+    },
+    {
+      "id": "CAND-ICAIED-2027",
+      "name": "ICAIED 2027 · International AI Education Conference",
+      "deadline_date": "2027-07-02",
+      "dates_text": "22–24 jul 2027 (resúmenes hasta 2 jul 2027)",
+      "location": "Copenhague / Virtual",
+      "url": "https://icaied.org/call-for-papers",
+      "areas": [
+        "ia",
+        "educacion",
+        "inclusiva"
+      ],
+      "type": "congreso",
+      "status": "needs_review"
+    },
+    {
+      "id": "CAND-AIED-2027",
+      "name": "AIED 2027 · 28th International Conference on Artificial Intelligence in Education",
+      "deadline_date": "",
+      "dates_text": "18–23 jul 2027",
+      "location": "Adelaida (Australia)",
+      "url": "https://www.aied-conference.org/2027/call-for-papers/main-track",
+      "areas": [
+        "ia",
+        "educacion",
+        "inclusiva"
+      ],
+      "type": "congreso",
+      "status": "needs_review"
+    },
+    {
+      "id": "IDW-SCIDATACON-2027",
+      "name": "CODATA / RDA · International Data Week (SciDataCon 2027)",
+      "deadline_date": "",
+      "dates_text": "Call for Submissions abierto (verificar plazos por pista)",
+      "location": "Internacional",
+      "url": "https://codata.org/call-for-submissions-international-data-week-2027/",
+      "areas": [
+        "cientifica",
+        "ia"
+      ],
+      "type": "congreso_seminario",
+      "status": "needs_review"
+    }
+  ]
+}
