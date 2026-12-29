@@ -8,3 +8,4 @@ Portal de convocatorias académicas de la División de Investigación del Recint
 - `sugerir.html`: formulario para proponer eventos por correo al coordinador.
 - `assets/logo-isfodosu-ministerio.png`: identidad visual institucional.
 - `data/events.json`, `data/sources.json`, `data/candidates.json`: datos verificados y fuentes de seguimiento.
+- 
